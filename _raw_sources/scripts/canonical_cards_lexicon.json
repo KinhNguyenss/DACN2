@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0",
+  "description": "Từ điển chuẩn 30/33 quân bài Hội đánh Bài Chòi (3 pho: Pho Văn, Pho Vạn, Pho Sách cộng 3 quân đen đặc biệt trong bộ bài 33 lá) tổng hợp từ Pdprp0-ybEU, hkkNZef02xU, wDnG-JEWnmU, 65FuZPqkowo, yrzI5MWz-_g và tư liệu dân gian miền Trung.",
+  "sources": [
+    "https://www.youtube.com/watch?v=Pdprp0-ybEU",
+    "https://www.youtube.com/watch?v=hkkNZef02xU",
+    "https://www.youtube.com/watch?v=wDnG-JEWnmU",
+    "https://www.youtube.com/watch?v=65FuZPqkowo",
+    "https://www.youtube.com/watch?v=yrzI5MWz-_g"
+  ],
+  "pho": {
+    "pho_van": [
+      {
+        "id": "ong_am",
+        "canonical": "Ông Ầm",
+        "aliases": [
+          "Âm Ầm",
+          "Ông Ầm Đỏ"
+        ]
+      },
+      {
+        "id": "banh_hai",
+        "canonical": "Bánh Hai",
+        "aliases": [
+          "Tráng Hai",
+          "Nhì Tráng"
+        ]
+      },
+      {
+        "id": "ba_bung",
+        "canonical": "Ba Bụng",
+        "aliases": [
+          "Tam Bụng"
+        ]
+      },
+      {
+        "id": "tu_tuong",
+        "canonical": "Tứ Tượng",
+        "aliases": [
+          "Bốn Tượng"
+        ]
+      },
+      {
+        "id": "ngu_ruot",
+        "canonical": "Ngũ Ruột",
+        "aliases": [
+          "Năm Ruột",
+          "Ngũ Rụi"
+        ]
+      },
+      {
+        "id": "sau_mieng",
+        "canonical": "Sáu Miếng",
+        "aliases": [
+          "Lục Miếng",
+          "Sáu Ghe"
+        ]
+      },
+      {
+        "id": "la_lieu",
+        "canonical": "Lá Liễu",
+        "aliases": [
+          "Bảy Liễu",
+          "Thất Liễu"
+        ]
+      },
+      {
+        "id": "tam_mieng",
+        "canonical": "Tám Miếng",
+        "aliases": [
+          "Bát Miếng",
+          "Tám Bồng"
+        ]
+      },
+      {
+        "id": "chin_cu",
+        "canonical": "Chín Cu",
+        "aliases": [
+          "Cửu Cu",
+          "Tám Cu"
+        ]
+      },
+      {
+        "id": "chin_goi",
+        "canonical": "Chín Gối",
+        "aliases": [
+          "Cửu Gối",
+          "Cửu Chùa"
+        ]
+      }
+    ],
+    "pho_van_van": [
+      {
+        "id": "bach_hue",
+        "canonical": "Bạch Huê",
+        "aliases": [
+          "Bạch Tuyết",
+          "Nhứt Bạch"
+        ]
+      },
+      {
+        "id": "nhut_tro",
+        "canonical": "Nhứt Trò",
+        "aliases": [
+          "Nhất Trò"
+        ]
+      },
+      {
+        "id": "nhi_bi",
+        "canonical": "Nhì Bí",
+        "aliases": [
+          "Thằng Bí"
+        ]
+      },
+      {
+        "id": "tam_quang",
+        "canonical": "Tam Quăng",
+        "aliases": [
+          "Ba Quăng"
+        ]
+      },
+      {
+        "id": "tu_moc",
+        "canonical": "Tứ Móc",
+        "aliases": [
+          "Bốn Móc"
+        ]
+      },
+      {
+        "id": "ngu_trot",
+        "canonical": "Ngũ Trợt",
+        "aliases": [
+          "Năm Trợt"
+        ]
+      },
+      {
+        "id": "luc_chang",
+        "canonical": "Lục Chạng",
+        "aliases": [
+          "Sáu Chạng"
+        ]
+      },
+      {
+        "id": "that_vung",
+        "canonical": "Thất Vung",
+        "aliases": [
+          "Bảy Vung"
+        ]
+      },
+      {
+        "id": "bat_bong",
+        "canonical": "Bát Bồng",
+        "aliases": [
+          "Tám Bồng"
+        ]
+      },
+      {
+        "id": "cuu_dieu",
+        "canonical": "Cửu Điều",
+        "aliases": [
+          "Chín Điều"
+        ]
+      }
+    ],
+    "pho_sach": [
+      {
+        "id": "ong_tu",
+        "canonical": "Ông Tử",
+        "aliases": [
+          "Tử Cẳng"
+        ]
+      },
+      {
+        "id": "nhut_noc",
+        "canonical": "Nhứt Nọc",
+        "aliases": [
+          "Nhất Nọc",
+          "Con Nọc"
+        ]
+      },
+      {
+        "id": "nhi_ngheo",
+        "canonical": "Nhì Nghèo",
+        "aliases": [
+          "Con Nhì Nghèo"
+        ]
+      },
+      {
+        "id": "ba_ga",
+        "canonical": "Ba Gà",
+        "aliases": [
+          "Tam Gà",
+          "Con Ba Gà"
+        ],
+        "sample_cau_thai": "Chiều chiều quạ nói với diều / Bầy gà kia đẻ nhiều con quá trời / Mùa này nhiều thóc rơi / Con ăn cho béo lớn lên cho nhanh / Bầy con kêu mẹ quá chừng / Ôi con... ba gà! Ba gà!"
+      },
+      {
+        "id": "tu_sach",
+        "canonical": "Tứ Sách",
+        "aliases": [
+          "Tứ Xách",
+          "Bốn Sách"
+        ]
+      },
+      {
+        "id": "ngu_dum",
+        "canonical": "Ngũ Dụm",
+        "aliases": [
+          "Năm Dụm"
+        ]
+      },
+      {
+        "id": "sau_buong",
+        "canonical": "Sáu Bưởng",
+        "aliases": [
+          "Lục Bưởng",
+          "Sáu Ghe"
+        ]
+      },
+      {
+        "id": "bay_thua",
+        "canonical": "Bảy Thưa",
+        "aliases": [
+          "Thất Thưa",
+          "Bảy Liễu"
+        ]
+      },
+      {
+        "id": "tam_day",
+        "canonical": "Tám Dây",
+        "aliases": [
+          "Bát Dây"
+        ]
+      },
+      {
+        "id": "cuu_chua",
+        "canonical": "Cửu Chùa",
+        "aliases": [
+          "Chín Chùa",
+          "Cửu Điều Sách"
+        ]
+      }
+    ],
+    "special_black_cards_33_deck": [
+      {
+        "id": "ong_am_den",
+        "canonical": "Ông Ầm Đen",
+        "aliases": [
+          "Ông Ầm mực"
+        ]
+      },
+      {
+        "id": "tu_cang_den",
+        "canonical": "Tử Cẳng Đen",
+        "aliases": [
+          "Ông Tử đen"
+        ]
+      },
+      {
+        "id": "cuu_dieu_den",
+        "canonical": "Cửu Điều Đen",
+        "aliases": [
+          "Chín Điều đen"
+        ]
+      }
+    ]
+  }
+}

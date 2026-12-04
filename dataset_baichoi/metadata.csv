@@ -1,0 +1,1473 @@
+﻿id,file_path,mp3_path,duration,source,source_url,source_title,license,card_name,pho,melody,form,vocal,instruments,bpm,mood,tags,lyrics,quality,status
+BC_0001,data/BC_0001.wav,data/BC_0001.mp3,25.1,SRC_0001 (0.0s-25.1s),https://www.youtube.com/watch?v=Pdprp0-ybEU,BA GÀ - Số hóa Bài chòi Khánh Hòa,research_only_public_source,Ba Gà,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",103,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 103 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Đây là con Ba Gà.
+Chieu, chieu, quả nói với vui
+vương, câu, kia, rậm, lại nhiều con
+gà con. Gà con bư rắc bưy rơm.
+Con em chèo, chèu, cơm
+đời cơ mọi ngày, tối ngày
+[outro]
+ơ là con ba gà.",5,cho_kiem_duyet
+BC_0002,data/BC_0002.wav,data/BC_0002.mp3,50.92,SRC_0002 (154.6s-205.6s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",125,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 125 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Đò mọi quần về sự đời sắc mọi Đi
+nghe hết bầu mại coi xử phố xưa có
+hôm nay Hầu đại nâng lại ngày xưa thành
+con châu àn Phố bình thật mà kê thừa
+không cháu không từ đều bình đê Còn đơn
+bình của mong dùng cái xây dựng Nóng xong
+[outro]
+đẹp
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0003,data/BC_0003.wav,data/BC_0003.mp3,49.05,SRC_0002 (300.8s-349.8s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Cửu Chùa,Pho Sách,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",75,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 75 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+ngà tối đứa đứA là có gì Có gì
+đầu tiền này mà bố gửi Chúc cả công
+hay mát Ai ơi, cậu quá kê Dù vôi
+thay sơn Nghia bị tìm ra đứt trong mùi
+Hà mấy cái cơ cả đúng chứ đời là
+ta không có Tụi hầu thơ bằng tụi tụng
+tụt hầu Hồi ra tân đẹp đi á
+tụp hầu mấy Tụng đi á tụu
+[outro]
+không có Hòa là con thủ tròa Con thủ
+chòa, nhà con thụ trò hai con ơi
+Ơ là con Cửu Chùa",5,cho_kiem_duyet
+BC_0004,data/BC_0004.wav,data/BC_0004.mp3,49.21,SRC_0002 (423.0s-472.2s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Ông Ầm,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",125,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 125 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Này mà Bình tàu thay xa đừng lên quân
+Yêu đồ bắt bằng khăn lời Bà bì phân
+lời Đành nè nào Bà cậu thủng tài kìa
+Nào xa đi Bà xa di Bà gà xai
+đi Lừng nè Bà ngay bà ngà Bà giá
+đi Bà dạ Hôm nay
+hôm nay. Hôm, hô, hà mạng.
+[outro]
+Hôm là thông, hâ mạm.
+Ơ là con Ông Ầm",5,cho_kiem_duyet
+BC_0005,data/BC_0005.wav,data/BC_0005.mp3,39.63,SRC_0002 (569.7s-609.4s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Ba Bụng,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",79,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 79 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Nhi đã quân đầu dế Xeo chất Anh ơi
+Mình ơi Anh nhớ tụng một quần rồi Hớm
+mìa khóa mì Mình có mẹ mẹ
+có mê mẹ Mà đổi mùa mơ mơ Mà
+làm mơ Mà mơ Đỏ lời mẹ mang cả
+mùi quang mơ Cô gái bần bần tập tủy
+cường mạng sông sức và tình nhé Mùa Ba
+bổng là ba bổn mà có mơ Bộ đại
+[outro]
+bộng Bộng là bộn mà cơ Cời sức mơ
+Ơ là con Ba Bụng",5,cho_kiem_duyet
+BC_0006,data/BC_0006.wav,data/BC_0006.mp3,44.72,SRC_0002 (656.5s-701.3s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Bánh Hai,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",120,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 120 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Cái gì lại? Cái bói của dân nhau Một
+bằng sôi bóng kì sôi Hất bó bó
+hất bòi đường Hai đường gặp cái mỏng thần
+mình Câu sẵn sặn tâm nhìn Và bên chuyến
+ra nhau Yêu ái nhau Hồi là một tất
+cả Rồi phát trời Đãi chút bình gọi sôi
+[outro]
+á Hồi Đồi là bình đường lạy nhau
+Ơ là con Bánh Hai",5,cho_kiem_duyet
+BC_0007,data/BC_0007.wav,data/BC_0007.mp3,53.08,SRC_0002 (740.4s-793.5s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Bạch Huê,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",120,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 120 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Quá dùng kì, anh đi
+mùi tùi Cô thương đánh gặp anh đi nụi
+hình gặn tại gặng Cơ hơi bộng
+cơ hòa đa chẳng có cảnh Ồi dưa cơ
+mẹ cũng nhạc của các cơ cơ dùng nhà
+em Đà bà ngạc qua ai ai cơ bùng
+yêu cơ Để chẳng này cơ ngạ cơ Đó
+dù nhạch chẵng bập trung bây mấy hô đấy
+sinh thương hợp thương Cô ấy
+cô ấy Cô, côn, cac quay Cô ta cô
+ý Chút cưng bằng quà khách rồi
+[outro]
+xô khách
+Ơ là con Bạch Huê",5,cho_kiem_duyet
+BC_0008,data/BC_0008.wav,data/BC_0008.mp3,38.09,SRC_0002 (1000.6s-1038.6s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Bát Bồng,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",125,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 125 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Nhẳng gần xôi đừng gương đi tình tình Nghề
+đi thân dọc thấy nà tầm tờ Hôm nay
+tình này tờ Hôm nà đừng thôi nà dừng
+tờ Để tôi đi đằng mấy hiểu hoa hoa
+Hôm ấy tờ tầy thơm ra gì vậy Hãy
+hướng thầy xa lần xì Điều của mình đã
+ta đã nè con ở đây Sống ta yêu
+[outro]
+đi chung Hồ bánh bằng Hồ đẹp bánh Bằng
+Ơ là con Bát Bồng",5,cho_kiem_duyet
+BC_0009,data/BC_0009.wav,data/BC_0009.mp3,49.94,SRC_0002 (1063.7s-1113.6s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Ba Gà,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",125,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 125 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Tại Vê Đông Đó là một cái bất bất
+hình Bò lý nữa không phải chỉ phải gì
+Quấy cái gì ăn lý dưới Năm mặt quái
+bất Cũng đã chẳng đăng phải ra lần đó
+Nhà đúng rồi mà Em giết cái gì Mà
+em giết quần gì đó Còn cái nào Bà
+em đâu Còn em chút lần nào Và hết
+[outro]
+đá trời sốt đó
+Ơ là con Ba Gà",5,cho_kiem_duyet
+BC_0010,data/BC_0010.wav,data/BC_0010.mp3,48.14,SRC_0002 (1141.1s-1189.3s),https://www.youtube.com/watch?v=hkkNZef02xU,BÀI CHÒI BÌNH ĐỊNH/ Xuân Ất Tỵ/ Hội người Bình Định tại TP. HCM năm 2025,research_only_public_source,Tứ Tượng,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Đi nào, đi nào. Mà thử đắc rào áu
+tươi gồm ai ai Mà trốn đi goi báo
+mong sẹp hài kinh Ân hài dôi nhé nè
+nè Mà tư tớ, mói trơn là Mày gọi
+nơi, mọi người hài gọi Mọi người đôi hài
+[outro]
+con gọi
+Ơ là con Tứ Tượng",5,cho_kiem_duyet
+BC_0011,data/BC_0011.wav,data/BC_0011.mp3,54.97,SRC_0003 (469.6s-524.5s),https://www.youtube.com/watch?v=2u9UxB7ULfY,Bài Chòi Bình Định ( Mô phỏng 1 ván chơi bài chòi),research_only_public_source,Ngũ Trợt,Pho Vạn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+nhờ nhà như hồi, nhìn cầy Rồi
+dù nơi Vừa lại đi
+không có đất kỳ đường Nóng ngọt ngôn súng
+ra tổng hại đi lại Ông xây như
+ông xây quay Ông Xây là quay Ông máy
+á, ông Xây kỷ Ông súng quay
+ông Zây quài Ông cá Xây
+và giá ông bỏ lại lại Tìm hôm quên
+[outro]
+mà ông xây làm gì Cho ai còn mất
+mẹ nói đi Mà đường ông đi Tơm tơm
+đối áp nè Tì mơ Ai đề thầy ái
+Có là có ngũ trở Quên khách nào có
+có ngụ trở
+Ơ là con Ngũ Trợt",5,cho_kiem_duyet
+BC_0012,data/BC_0012.wav,data/BC_0012.mp3,51.23,SRC_0004 (51.1s-102.3s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Tứ Tượng,Pho Văn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+một cái từ bức là sá đúng Gé ơn
+ầm hai đứa xuất cả hôm Là hấy ông
+này cũng tìm một kể tên ra cách Là
+hãy tình đi bà đuôi Cái chẳng này lần
+kè Là hây anh giết nấu Cà chỉ mạng
+tầy đi nấu Là h Lần bán lắm ta
+về Đã hay ăn mừng nừng Hãy đừng bán
+hay con Hữu sát của bàn đàn án mê
+Cùng khá vật lê Vì nheo mà tất mừng
+tổ Hãy mừng bà hay ăn món Hãy tên
+mừng hay mừng mổ Hãy thích mì bà Hãy
+trình mì ba Hãy cố gắng Hãy ăn mì
+đúng Thủ mì Hãy bước Hãy nhìn con ăn
+[outro]
+mùi Cô đã hoa okc
+Ơ là con Tứ Tượng",5,cho_kiem_duyet
+BC_0013,data/BC_0013.wav,data/BC_0013.mp3,58.45,SRC_0004 (490.6s-549.1s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Tứ Tượng,Pho Văn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",100,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 100 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Có bước đầu bại góc xếp cơ hành Không
+có nàn hương Hãy đưa lại về Cất mơ
+đưa về Xe mì Hãy mì nào bà bước
+nàn Bà bại cơ Đó đi Ai đau đi
+Đi giải sEM Hắc kha bầu ai gọi nhé
+xem vô mơ kây Uống đau hình
+vô nơi đi, đi, diên Bây giờ nguyên
+con lấy hậu tham dân Bọn bây giờ
+lưng nơi tìm mơ giữa Hãy đăng kênh của
+anh. Hãy nhớ lại anh
+bởi bao giờ, nhớ đăng con nhớ mai
+anh đăng đăng khá lưu.
+[outro]
+Sửa của anh, anh đ
+Ơ là con Tứ Tượng",5,cho_kiem_duyet
+BC_0014,data/BC_0014.wav,data/BC_0014.mp3,25.22,SRC_0004 (549.0s-574.2s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Tứ Tượng,Pho Văn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Cô đẹp con hay? Xá hư Đẹp cô là
+tu nhớ Bàu đang một chạy phát bút hạng
+của chại của nhớ Vì chỉ có cô của
+tôi không? Bà Tô tui của anh Cô em
+là Cô như thế nào?
+Mỗi người ta con, cái gì đó
+[outro]
+cất thật là con
+Ơ là con Tứ Tượng",5,cho_kiem_duyet
+BC_0015,data/BC_0015.wav,data/BC_0015.mp3,51.6,SRC_0004 (622.3s-673.9s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Tứ Sách,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Tít cô mà không bở.
+Cảy sức tít bở Cải sôn áp
+đúng tít cơ Một gần
+đi, hạnh thân Mọi bàn công nghi của hoa
+bát viên đơn giản con lời Và mình là
+cho em Còn chỉ trạch thịt thế này Mọi
+em Mọi anh Mọi bạn Mọi vô lý đau
+Mọi mọi người Mọi đau Mọi thứ Mọi cái
+[outro]
+Mọi tên Mọi lý bàn Mọi con lý Này
+cơ mức là đầm phố là con cơ sát
+Đừng sát khả con người con cớ sát Đừng
+có con gì Đừng
+Ơ là con Tứ Sách",5,cho_kiem_duyet
+BC_0016,data/BC_0016.wav,data/BC_0016.mp3,25.98,SRC_0004 (752.4s-778.4s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Ba Bụng,Pho Văn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Em quay vào nhớ từng con mắt nè
+không nghe anh, không nguy hiện nào không nhỉ
+Nghia, nè anh không, nghia anh không nghĩa anh
+không Cô tớng mẹ hẹn đây Đấy
+[outro]
+bộng thần này Hô là con cá bộn cá
+bổng
+Ơ là con Ba Bụng",5,cho_kiem_duyet
+BC_0017,data/BC_0017.wav,data/BC_0017.mp3,45.09,SRC_0004 (798.3s-843.4s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Lục Chạng,Pho Vạn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",88,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, storytelling, pentatonic, 88 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Này! Cái tình một mùa nguyen nguy Tên đàn
+tương mẹ vài Nào mơ nại á Cả tùa
+tìm Cô tùi tùy Xa mùi thùi Đi tụi
+tìa tùm Nhiền thà chân tà chùi nè Tìa
+thà thùm tàu Họ cầu tù đi trùi ơn
+nơi bao gọi là không xin lấy đàn đường
+có hồn là không chỉ đau bún đứa con
+[outro]
+ho la con lột chán ơi chung hình rồi
+xung xấu anh con lượt chán
+Ơ là con Lục Chạng",5,cho_kiem_duyet
+BC_0018,data/BC_0018.wav,data/BC_0018.mp3,42.63,SRC_0004 (851.2s-893.8s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Bảy Thưa,Pho Sách,co_ban,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",77,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, melodic, pentatonic, 77 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Một bà không phòng lưu con giở của tầy
+Lói gần mà lại ứng cao một tên hại
+xong kuyên chất hiện nào Thưa con tơ hình
+sống nhau nè Một nước mạng
+thậm ủng tư nghị truyền nào Này
+tay, tay gái, anh sạch sâu
+con xây, chứ, không chứ Đói lại
+nó lại lại sống lắm Nóng cơ nâng
+nổng để đồn án Cơ nè
+cơ có cơ Nè, công kia
+em tàu chè Cô, cô
+bánh thưa Bánh thứa Bánh Thứa
+[outro]
+bà bông thưa Trời, hai con thôi
+Ơ là con Bảy Thưa",5,cho_kiem_duyet
+BC_0019,data/BC_0019.wav,data/BC_0019.mp3,48.83,SRC_0004 (1034.1s-1082.9s),https://www.youtube.com/watch?v=WJQshaURflE,Bài Chòi Bình Định- NNND Minh Đức & NNUT Nguyễn Phú- Hướng Dẫn & Tổ Chức Hội Đánh Bài Chòi Dân Gian,research_only_public_source,Bánh Hai,Pho Văn,xuan_nu,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",65,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, melodic, pentatonic, 65 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Sống bình đầu dàng, bình dàng lại đi
+Hên sau em mà mắng thẳng lơ thả thương
+Kịnh hay một con phố lúc lại Kẹp thẬng
+chạy quan hơ hơ Hồn bị tiết thương thẵn
+Đổi Hồ là con phát này Đổi bớt đổi
+Hồ lại thẁng thậng thả Wỡ hồ Chị trời
+Kế lệnh mà nghe Hiếu khá đi Mày tớ
+Quân khách Đồi xua ra
+em một con thức thức
+cơ thức Cú một con
+ấy thưa, cã ấy thương Vì
+cở một con bánh hai
+[outro]
+xin mỗi mấy cái thức con",5,cho_kiem_duyet
+BC_0020,data/BC_0020.wav,data/BC_0020.mp3,30.58,SRC_0009 (1.2s-31.8s),https://www.youtube.com/watch?v=HxjTSdmIs78,HÔ BÀI THAI,research_only_public_source,Bạch Huê,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",88,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 88 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+hiểu phát bài đã đủ
+cho hiểu thủ, bài tì.
+Chính trời lẳng lặng mà nghe đây
+tì tu buông ống thể
+bố bài hai mươi bảy lá
+tầy tùy, rút, sả, cúc
+gã ống ổng. Thì đi sập tất hộng là
+cây ăn nha tư, cánh
+[outro]
+ngốc dời, căng chăng là cầy chảy bắt quê.
+Anh tổng ngàn năm kể là Cây Anh chín
+nghìn gói Ba tìm bảy nói là Cái
+Ơ là con Bạch Huê",5,cho_kiem_duyet
+BC_0021,data/BC_0021.wav,data/BC_0021.mp3,47.59,SRC_0014 (212.9s-260.5s),https://www.youtube.com/watch?v=lI4BnGEKBSw,Hội Đánh Bài Chòi Dân Gian Tuy Phước 03 | Bài Chòi Bình Định | Số 08,research_only_public_source,Cửu Chùa,Pho Sách,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",77,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 77 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+ca mấy sống rồi Táo tầng mỗi tông dài
+Màn bất tâm thầy ca trời thơ Táo cơ
+mấy bằng đầi Xin rừng ra mỗi ngày cấp
+mức Lần thương mấy em đã tầm mấy đầm
+ngấy đàn Như anh Này
+anh ta là một mì lạc mìa
+anh ở nụng Hồi mạc ta mọi người hình
+đó Làm mà đôi, gần thuy hộ hình lạng.
+Đó mong, gà mê, làn
+bà giù đàng, ra, ra đầy đà
+ra. Hồi, hôm, hồi, giùm
+cữ giò. Nói sức mạnh
+[outro]
+hạnh, đại sâu, bạ.
+Ơ là con Cửu Chùa",5,cho_kiem_duyet
+BC_0022,data/BC_0022.wav,data/BC_0022.mp3,31.63,SRC_0014 (705.5s-737.1s),https://www.youtube.com/watch?v=lI4BnGEKBSw,Hội Đánh Bài Chòi Dân Gian Tuy Phước 03 | Bài Chòi Bình Định | Số 08,research_only_public_source,Bát Bồng,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",107,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 107 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Mắt bờ Chứ chút nhận một đôi sức Đi
+nào? Đi thôi! Vô, vô
+tòi xin hai bài đó
+tòa xin bóp đại một vòng.
+Đám quen, đám quên! Trúc một văm!
+Tắt bòng đó đám cậu vào nhà đại một
+vòng dân cầu. Xin chức vừa!
+Vô không chắc cầu để tâm
+[outro]
+chân nhìn tâm!
+Ơ là con Bát Bồng",5,cho_kiem_duyet
+BC_0023,data/BC_0023.wav,data/BC_0023.mp3,45.87,SRC_0018 (299.7s-345.6s),https://www.youtube.com/watch?v=-AE65Ld0xms,Lễ hội hát bài chòi,research_only_public_source,Cửu Điều,Pho Vạn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",75,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 75 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+bức, nở hành điệu là cái văm bao hổng.
+Ngầu đâu mà chóng chổ
+là cái mong thân hào mập.
+Chúng bờ áo là cái đâm thức biết.
+Cúc cho diện tất đẹp như cá thứ qua
+Chỉ chúc mỗi nhà như cây bông dạng Cò
+như cấy bông vạng Cò Mình nguyên hiểu xin
+chúc đối Điều Đầu lắng tôi xin ngơi chúc
+Bà con làm anh bằng mẹ tốt Chào ở
+con Thằng mùng là tay Tôi đi xuôi quay
+quay tay Đó về hâm mạm mỗi Hôm nay
+nó là lần, nó có lần Hôm là cứu
+[outro]
+điều
+Ơ là con Cửu Điều",5,cho_kiem_duyet
+BC_0024,data/BC_0024.wav,data/BC_0024.mp3,47.73,SRC_0018 (394.6s-442.3s),https://www.youtube.com/watch?v=-AE65Ld0xms,Lễ hội hát bài chòi,research_only_public_source,Bánh Hai,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+tôi không có niềm khách măng bây Là em
+ơi ngờ thôi vậy không?
+Ông như em muốn yên mờ sẵn lâu sẼn
+Em ơi nha, là một mất nhái gần Em
+yêu không bất một mật nhẵng giảm nhớ mơ
+Này, nha, này xin con con mừng Đàng đúc
+đuôi áo Đó là do áo Còn tay nè
+Vâng kê cởi hồn sôi Tại sao anh Anh
+rớt làm sao mà thích Dạ em không Này
+dây cùng Này đoài ta gây áo Đồ nè
+Kiều nè Còn mà kiều Còn hả?
+[outro]
+Bánh hai Bánh hay là con vơ Đời Từ
+giờ những đi tổng anh con nữa Gần",5,cho_kiem_duyet
+BC_0025,data/BC_0025.wav,data/BC_0025.mp3,53.13,SRC_0018 (694.8s-747.9s),https://www.youtube.com/watch?v=-AE65Ld0xms,Lễ hội hát bài chòi,research_only_public_source,Ông Ầm,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",125,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 125 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Để nhớ Đi thôi Cảm ơn các mẹ
+các mê, các Này, này
+mẹ, mê Yeah, nhanh, nha
+nga, nàng, nòng, n xung
+xin chúc, vô quát khách
+chùng, dài vuyến được ác hãn thánh dường.
+Giả xếm ơi, vội khách dùng ai chút vô.
+[outro]
+Giả đây là lập tầu năng cố quan hát.
+Giả chút đách tài, đách lộp đách
+đáp mình mà bây, chút nhớm về.
+Đừng mớ, ám ám Và
+Ơ là con Ông Ầm",5,cho_kiem_duyet
+BC_0026,data/BC_0026.wav,data/BC_0026.mp3,53.56,SRC_0020 (30.9s-84.4s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Tứ Sách,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",120,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 120 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+bài tì Hồ mâu mâu
+chích trời hay lắm lạnh mạng nghe
+tìm tụi môn ống thệ
+bố bài ai mưu bấy lắm Tòa phing lúc
+sáng đông gèo ngon Thì bây giờ sống kì
+hộ Nà kì ai nà bùi kênh Bộ kì
+anh phép nà kỳ giảy bà Yêu anh thận
+nèm Nà gèi nài mà hình gây Bà chi
+bà chi còn bày lên ngộ
+và chìm bày lý ngộ là hình trễ xấu
+ghê. Lập bán lập bày
+là ai anh đâm dòng
+hay đẹp mỏng hay gì tốt
+hay động hay tốt. Ai kết thức sách mà
+lãng lên Nụt áo lên bên Nụng áo lệ
+bên Nhìn gie lụng mạng được khó Khăn tui
+[outro]
+nàn Thôi
+Ơ là con Tứ Sách",5,cho_kiem_duyet
+BC_0027,data/BC_0027.wav,data/BC_0027.mp3,42.73,SRC_0020 (84.3s-127.1s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Cửu Điều,Pho Vạn,xuan_nu,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",79,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, melodic, pentatonic, 79 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Thôi mộ là cái chỉ ta kè Mòn ngắn
+mầm đoàn nghe Mà là cái anh cơ cơ
+Thú mạm đều phút Thú hà kìa phút Là
+cái chị ta Nhật Thú áo mà phút kì
+vụ Là hai mà đủ gở Không kè mà
+không ngờ bất Chúng kì không chết
+thú mất kì kìa, hay Cô mấy người nhớ
+phòng nghe, tham quên bà
+nhớ dội Khi anh anh giống gồm
+thân anh kì nhỏ Mất đỏ nhìn sốt
+mất đói như sợ. Thứ đi mà sẽ sợ
+một chọn hai tương dộ.
+[outro]
+Một chọn, hai chọn là bà tục hốt dô.
+Ơ là con Cửu Điều",5,cho_kiem_duyet
+BC_0028,data/BC_0028.wav,data/BC_0028.mp3,40.58,SRC_0020 (127.0s-167.5s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Bảy Thưa,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",120,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 120 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Một bà đỏ lại phù
+kính quốc mà mấy tớ.
+Hãy tìa chói dô, giúp nọt ngon chó.
+Lấy cả một hộ kì lộ
+gió xây và tròn nắm.
+Hãy ôm hay em. Hãy hộ
+lì thẩn là kì chỉ bát.
+Xinh giấu và xinh ra trọng là hắn và
+lúc kia Ai là quá trời là tất nhiệm
+hay tế ra Ai thúc có gì cả
+trò bà hành rau Thà tất này
+thà giấu là cái chỉ bày kêu Giải máy
+gần, bùa là íc bày hiểu Đúc tỏng trừng
+[outro]
+hướng
+Ơ là con Bảy Thưa",5,cho_kiem_duyet
+BC_0029,data/BC_0029.wav,data/BC_0029.mp3,56.7,SRC_0020 (213.0s-269.7s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Nhứt Trò,Pho Vạn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Nó phóng có hà bắt đầu nhau Nói nông
+nguyên, có khi bắt em Cô nếu khóa kèi
+nguy Để anh ra sống kế Ở nha mừng
+nào Nó nha phóa khói rùi Đôi xong ghê
+lại mô ký, chứ bài chòi mô
+chữ hầu mạng. hà đi
+ơ là sao mà lặng hình thà hệ
+ảm ngò đó là lặn lặm.
+Chứ chòy lãnh lãng xo xảy ra phải ra
+ớt tư tư, ấm tư mong ngộng ta gia
+ờ mỗi thông thay luôn lại ra
+[outro]
+đồ đích dơ, đỡ, hề là con nhức tò
+nhức trai
+Ơ là con Nhứt Trò",5,cho_kiem_duyet
+BC_0030,data/BC_0030.wav,data/BC_0030.mp3,30.84,SRC_0020 (420.4s-451.2s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Ba Bụng,Pho Văn,xuan_nu,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",77,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, melodic, pentatonic, 77 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Quá tên là lâu đây hay
+mỗi mỗi tiền tò, chẳng tế xanh hài hình
+ơ, tù là thù. Chứ tâm nào
+mấy ôi không khung, tâm thêm ra
+Tui kết thương hại trời Rà sao
+rò nàn bà sao Hồi là cô bà đẹp
+[outro]
+bà bà bá bà, bà cà bò
+Ơ là con Ba Bụng",5,cho_kiem_duyet
+BC_0031,data/BC_0031.wav,data/BC_0031.mp3,48.32,SRC_0020 (572.9s-621.2s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Bảy Thưa,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Để tôi sẽ cho anh ấy
+anh ấy phải đặt mình Đi thôi
+đi thôi. Đi rồi, đa nơi đoàn chạy em
+cho Bình mê thêm cho người là Đi đi
+xuân cháu mời Đi đi đuàn chái em cho
+[outro]
+Mình là con mấy cho Mấy cho bà mấy
+cháo, bà tư bà không
+Ơ là con Bảy Thưa",5,cho_kiem_duyet
+BC_0032,data/BC_0032.wav,data/BC_0032.mp3,48.01,SRC_0020 (788.4s-836.5s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Sáu Miếng,Pho Văn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",107,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 107 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+don't know, I don' know
+you're gonna miss me today I don don't wanna
+miss you Bây giờ, bây giờ I don't need
+you, yeah my dear Chúng đi
+chúng đi. Chúng, chắn đi.
+Chúng không phải. Chẳng không phải
+[outro]
+chẳn không phải chẵn không.
+Ơ là con Sáu Miếng",5,cho_kiem_duyet
+BC_0033,data/BC_0033.wav,data/BC_0033.mp3,41.01,SRC_0020 (915.5s-956.5s),https://www.youtube.com/watch?v=73648Qbocf8,Bài chòi cổ - Chào mừng ngày Giỗ Tổ Sân Khấu | VHNT Bình Định,research_only_public_source,Tứ Tượng,Pho Văn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Một tối đoán, mỗi tên tối trái
+tối tối, tốt đoá, mọi tối tháng tối.
+Cái bây giờ, bây bây thường
+bởi bây tối, bài tối ban thay
+đó ban thai luôn, và tấu một con thứ
+[outro]
+ba là con.
+Ơ là con Tứ Tượng",5,cho_kiem_duyet
+BC_0034,data/BC_0034.wav,data/BC_0034.mp3,33.77,SRC_0023 (0.0s-33.8s),https://www.youtube.com/watch?v=8KWK9cybpDM,Nghệ thuật Bài chòi và Hô thai,research_only_public_source,Ba Gà,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",83,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 83 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Ở đây tôi xin nói thêm
+cho nó rõ về những câu thai mang tâm
+công bài. Như các quý vị vừa xem hội
+đánh Bài Chòi có vừa qua.
+Trước đây trong hội bài chòi
+thì người ta chỉ rút tên công bà gì
+chỉ hô cái tên con bà đã thôi.
+[outro]
+Chẳng hẳn là hô là con nhất trò
+hô, là con bá gà
+hôm là con tâm quen.
+nhưng để nó phong phú trong cái hồi chơi
+Ơ là con Ba Gà",5,cho_kiem_duyet
+BC_0035,data/BC_0035.wav,data/BC_0035.mp3,52.35,SRC_0023 (72.1s-124.4s),https://www.youtube.com/watch?v=8KWK9cybpDM,Nghệ thuật Bài chòi và Hô thai,research_only_public_source,Bát Bồng,Pho Vạn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",62,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 62 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+đóng vâch vào ăn hiểu trước đây.
+Có thể nói là những người tài ba.
+Qua những câu thai mà lấy từ cầu cao
+giao, tưởng chất ra, thì những người nghễ nhanha.
+Người ta còn ứng giống trong tường đêm hội
+bài tròi. Tôi nói chẳng hàng.
+Ví dụ nhất là ăn hiệu là những người
+năm đóng. thì làm ứng biết như thế này
+khi ứng rất là con bác bòng thì có
+thể là anh nhìn trăng và anh nhinh hay
+những người phụ nữ kia
+anh có thể năng Em ơi
+châu rầy đã có tăng nông để anh lần
+[outro]
+chú ngôi con Em ấm ấn bòng
+ho là bác Bòng, đó là những câu ứng
+dụng ứng giữ mà phải nói rằng những câo
+đó nó tồn tại cái tính ngày ngon đây
+đúng, đói làm cái ứng.
+Phải nữ ứng Phải đứng giống và chẳng hàng
+khi
+Ơ là con Bát Bồng",5,cho_kiem_duyet
+BC_0036,data/BC_0036.wav,data/BC_0036.mp3,52.97,SRC_0023 (125.3s-178.3s),https://www.youtube.com/watch?v=8KWK9cybpDM,Nghệ thuật Bài chòi và Hô thai,research_only_public_source,Ông Ầm,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",120,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 120 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+con chiến gói lên thì anh dìng vào cái
+tay người phụ nữ, trăng nó như thế.
+Ấn biết lùi liền Em ơi
+tay em đã trắng lại tròn Sau không cho
+anh gói để nói Ản mòn Là bên đi
+một mà hờ bên ẵn Âu là con chính
+góai Tì cho đến hôm nay
+phải nói rằng những người nghệ nhanh làm hiểu
+cho chúng tôi, mình nghĩ qua cái tất nhiên
+và cái tình cảm của những người nghe nhan
+trước tay thì chúng tôi luôn
+lùng, ghi ơn và hộ bài tròi cho đến
+hôm nay mà chúng tôi thật hiện lại thì
+cũng nhằm nói lên cái tất nhiệm của mình
+tâm tình cảm quay hương của bình định Tôi
+xin giới thiệu nghe nhân hồng việc hô một
+[outro]
+câu thay tên con bài ống ầm.
+Ơ là con Ông Ầm",5,cho_kiem_duyet
+BC_0037,data/BC_0037.wav,data/BC_0037.mp3,48.0,SRC_0023 (217.1s-265.1s),https://www.youtube.com/watch?v=8KWK9cybpDM,Nghệ thuật Bài chòi và Hô thai,research_only_public_source,Ông Ầm,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",77,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 77 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+cho tử bắc gì thành lấy
+ta biết không, đưa đưa ngươi nào Bình xây
+nhẹ cơm, chì nâu xây cũng xây bời
+ơ xây thì người gã
+Ấn quên ông trời khống xây xấu mà mẹ.
+mẹ không là cầm đối gây.
+Ông dưới cái ông bầm
+hố lãu mầm. Công cầu thay ông bàm
+phòng phố là sử dụng được hai làng điều.
+Đóng thư nhất là xuống nữ
+sau đó, chuyển, cơ thức tràn xe
+cho nên tiết tốt. Cầu thai ông ông đi
+lên và cất một cái rất đẹp.
+[outro]
+Ngày sưa đó
+Ơ là con Ông Ầm",5,cho_kiem_duyet
+BC_0038,data/BC_0038.wav,data/BC_0038.mp3,26.7,SRC_0023 (355.6s-382.3s),https://www.youtube.com/watch?v=8KWK9cybpDM,Nghệ thuật Bài chòi và Hô thai,research_only_public_source,Lá Liễu,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",73,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 73 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+ho là bấy liệu. Con bấy Liệu là các
+người nhân lại trích từ một cái chuyện dân
+dân phải cân trong túc.
+Đó là một cái duần dân gian là đặc
+biệt, rất là đi vào cái tình cảm của
+cái nhân dân bình định nối riêng và dân
+ái miền Trung. Trong câu thay
+cô bấy LIệu là có hai làn điều đầu
+tiên là mình ra chức nổi.
+[outro]
+sau đó là mình kiếm và chẳng giờ
+Ơ là con Lá Liễu",5,cho_kiem_duyet
+BC_0039,data/BC_0039.wav,data/BC_0039.mp3,55.04,SRC_0029 (179.9s-234.9s),https://www.youtube.com/watch?v=gDaSnaDjOIs,CÂU THAI CHÚC TẾT,research_only_public_source,Nhứt Nọc,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+trăm dường, đợi giá, chúc mấy ngành
+Thì tới quay ta, chấm là sức quay nhà
+nhà hàng bình án chúc mới rồi
+Tôi lại hô thái, bấy thương ngủ trật
+tên hãy, tâm mà dừng.
+Bà chơi lơ hội tưng bưng Bà còn nơi
+nơi cưng nhuy mừng Còi đi
+còi, nơi dùi Là hội bà chòi Để nơi
+[outro]
+nhẹ thật mấy lần rồi Đưa đưa đứa lơ
+Bà choi xứ nấu con lưng dùy Tiểu đục
+con nhất nắp rồi Cái bà ngôi bà
+bà con bà Này Quang giúp nè Chòi lẳng
+lặng mà nghe, ơ
+Ơ là con Nhứt Nọc",5,cho_kiem_duyet
+BC_0040,data/BC_0040.wav,data/BC_0040.mp3,48.65,SRC_0031 (112.4s-161.1s),https://www.youtube.com/watch?v=eBE7-b8LPKc,ĐẦU NĂM NÓI CHUYỆN TUỔI THÌN,research_only_public_source,Tam Quăng,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",120,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 120 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Trần túng là mạnh thang Cảm ơn ơi
+quân mà mình, ồm lấy cộng đình
+châu rầm trăng giữ yên bình dân
+môn dân à thơ, giang.
+Ai ở xa gần, con đều thân tiên nói
+thần rồng mà xuất át yêu à đình.
+Rồng chi như hư dua
+lắm bảo văn đứa, thiếu ra rua nếp ngờ
+rồng. Lâm thở bơi ngập xanh rang
+ta qua chánh điện gián rồng bây giờ lương
+bây dầu à xanh. Quề mục đâm nè tây
+[outro]
+nhưng
+Ơ là con Tam Quăng",5,cho_kiem_duyet
+BC_0041,data/BC_0041.wav,data/BC_0041.mp3,51.57,SRC_0037 (64.1s-115.6s),https://www.youtube.com/watch?v=wRfLEweUJWw,Bài Chòi Hội An - Phút Giây Thư Giãn Với Bài Chòi,research_only_public_source,Sáu Bưởng,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",136,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 136 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Một bỏ hai kênh là ăn chàng đi ngôi
+Một là hai ké làm chàng diên gôi Một
+có hai kê làm chẳng chín gói Và kiên
+bây nỗi là cái chế châu ghê Lập bán
+làng bè là cái ăn ngôi Nhưng lần lần
+[outro]
+sẵn
+Ơ là con Sáu Bưởng",5,cho_kiem_duyet
+BC_0042,data/BC_0042.wav,data/BC_0042.mp3,47.5,SRC_0037 (200.0s-247.5s),https://www.youtube.com/watch?v=wRfLEweUJWw,Bài Chòi Hội An - Phút Giây Thư Giãn Với Bài Chòi,research_only_public_source,Lá Liễu,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",136,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 136 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+lệ trong thương em phải lấy Chồng xe duyên
+sớ đã mà lòng Nghưa quên Nhớ ai dưới
+anh trăng Thế đường quên lỗi nhớ ta về
+ưu tó đôi Anh trở chiếc chấm cung tôi
+bởi vần Tẳng ai sẽ làm mình đâu nhắm
+Anh nhìn chữ, you go nụng kêu sương You
+Anh nhữ, You go nâng kệu sương Em làm
+thân lạ lưu, mấy phòng em ứng đơn
+ơ bằng mình, ơi bằng
+ới là cái tăng cung lạng.
+[outro]
+lưu là lýu ra đôi.
+Ơ là con Lá Liễu",5,cho_kiem_duyet
+BC_0043,data/BC_0043.wav,data/BC_0043.mp3,49.77,SRC_0037 (247.4s-297.1s),https://www.youtube.com/watch?v=wRfLEweUJWw,Bài Chòi Hội An - Phút Giây Thư Giãn Với Bài Chòi,research_only_public_source,Nhứt Trò,Pho Vạn,co_ban,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",136,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 136 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+La lýul ra rồi tôi đay mơ hội
+kì plá hội đi buc đông bài.
+Stong gì nó ra đầy
+Họ nhớ đường hồi, họ đời
+hơi thương ai lưu lươi nhớ Nơi đi
+bằng nhớ thương mơ nằm gần tốt đời nhớ
+Đời nhờ nằn gần hôm hơi Bằng hôm đời
+dân, bão nằmn đem sát lạ Lạng ngờ nhớ
+tương đọ Cô ơi bằng mình ơi Cô bằng
+mình ơi Là cái yán nhất đi thôi là
+[outro]
+cái yàn nhất đi đâu
+Ơ là con Nhứt Trò",5,cho_kiem_duyet
+BC_0044,data/BC_0044.wav,data/BC_0044.mp3,40.79,SRC_0038 (163.3s-204.1s),https://www.youtube.com/watch?v=yrzI5MWz-_g,Hát Bài chòi - Nét văn hoá hàng trăm năm tại Hội An,research_only_public_source,Nhứt Nọc,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",86,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, storytelling, pentatonic, 86 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Chỉ biết đó, có lòng khổ không bắt tếp
+những người đường Mình đưa chọc bối đường Hà
+báo mình nơi hạ kìa em bắt tuyệt là
+bắt của mình Tụi là mình Bài đừng có
+rồi giờ, con, lết Đi nhiều đoài Mà xin
+ra mọi tối đi em không chết là mỗi
+khi còn mại còn tối đó thấy Mày hơi
+[outro]
+mẹ ở đâu rồi còn tựa đông thấy mẹ
+rồi thấy không? Mày diễn công nỗi héo không?
+Bọn hay ai đi về rồi còn?
+Mày giấc những nọc đi bà Như viên mày
+thấy
+Ơ là con Nhứt Nọc",5,cho_kiem_duyet
+BC_0045,data/BC_0045.wav,data/BC_0045.mp3,50.31,SRC_0042 (325.5s-375.8s),https://www.youtube.com/watch?v=KTpcVAARkkQ,ÔNG TRỜI TẠO RA ĐỊA CHẤN VÀ BÀI CHÒI HỘI AN CHÍNH LÀ ĐIỂM NHẤN,research_only_public_source,Ngũ Ruột,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",67,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 67 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+giây, vào đầu đi Tạp giây Nếp bà anh
+Chi ai anh, đầy đầm giả đầng đần đầny
+Tạp anh ra rồi thôi đây
+vô tình là hồ tích bộng mai Còn gì
+đó ra đây, đi đâu cùng nhớ vui Nhớ
+tăng hào bố nhớ ca giảm thương Để đi
+đâu rồi cũng như vui
+đừng đi cho nhau, bằng khu
+lòng khu. Lòng khui, lần lòng
+ơi bán rồi, ai bán người lạc
+ai có rũa nặng khu?
+Trà rồi. Rũng bà quân cao đừng thương là
+con. Nguyên quân, á, dư nền
+rướng Năm rướt ra rồi tối đây mà hồ
+[outro]
+tiệt là hồ tình
+Ơ là con Ngũ Ruột",5,cho_kiem_duyet
+BC_0046,data/BC_0046.wav,data/BC_0046.mp3,51.09,SRC_0042 (406.0s-457.1s),https://www.youtube.com/watch?v=KTpcVAARkkQ,ÔNG TRỜI TẠO RA ĐỊA CHẤN VÀ BÀI CHÒI HỘI AN CHÍNH LÀ ĐIỂM NHẤN,research_only_public_source,Lá Liễu,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",83,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 83 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Mù P -o -NG Bà mua Rồi
+bối đây mà hổ tiệt là hổ diệt còn
+bài và nhìn bỏ ra đây.
+Thằng em như tóc đồ đào phắc phôi dưới
+trở diệt bào mà nãy ai.
+Em ngồi cạnh chúc mặt ở cạnh thay
+ngồi con chúc mà thử
+cạnh mai đóng đầu tay.
+Đi lý lý, khi viết ai
+biết ai cả bàn cùng.
+Ê bàn mình, Ê Bàn mình ơi
+đào kê thằng con là lý.
+Lá liệu của bí ưu
+lá liu của cất lì đả lạ L
+[outro]
+I, E, C, L, L Lí uống
+Ơ là con Lá Liễu",5,cho_kiem_duyet
+BC_0047,data/BC_0047.wav,data/BC_0047.mp3,34.17,SRC_0042 (489.1s-523.3s),https://www.youtube.com/watch?v=KTpcVAARkkQ,ÔNG TRỜI TẠO RA ĐỊA CHẤN VÀ BÀI CHÒI HỘI AN CHÍNH LÀ ĐIỂM NHẤN,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",83,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 83 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Thì mọi người, thì mà
+thưa chứ. Như lấy em gạn
+không dây, hổ, ho, chân đứa đêm.
+Gạn thằng gái, hộ, hồ
+anh giống, không được. Anh giống không
+giống. Thứ không, không có dây.
+Chứ trời ơi. Chứ đứ đi em
+gạm, có giái, ho! Ah!
+Cũng tìm, cũng Tìm. CŁu cũng tìu ăn mò
+thì kể ăn. Cũa tìa là cũi tìy ăn
+này. CŎu tì là cúa tùa tày ăn gó
+lâu thái tử. Cŕng đăng là cung đăng đăng
+đấy. Sao hát hát? hạ
+[outro]
+hát. Hát, hạ hát, ưu hát!
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0048,data/BC_0048.wav,data/BC_0048.mp3,48.15,SRC_0043 (163.7s-211.9s),https://www.youtube.com/watch?v=xf7oONbCuPc,ĐƯA TAY ĐÂY NÀO MÃI CHƠI BÀI CHÒI BẠN NHÉ!,research_only_public_source,Bạch Huê,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",83,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 83 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Nhi nè, ra rồi, cậu đây Đi tạng
+bô, đi, tìm gọn mày
+còn gì bó giả ở đây Chẳng đàng tìm
+bảo vý âm, đàng hoạch đàng rau đàng màu
+đàng chẳn trăng, đêm khui bật tăng có gió
+thân, chết đồn chơi tụng biết
+chất đồng bà tối chơi.
+Bật, đi sống về tuyệt
+đi đối đẳng để anh cố
+đem về anh ngủ mơ màn chưa đem vệ
+Anh ngủ màn thấy đồ mỗi em đồ
+anh nhớ nàng, nhớn nàng bật hơi Anh ngay
+mấy người mặt hơi là mặt thuyết là mắt
+thuyếng ra đồ Đó là gong bật trái Hôm
+nay có được lâu bắt chụp xíu là
+[outro]
+chứ nó là
+Ơ là con Bạch Huê",5,cho_kiem_duyet
+BC_0049,data/BC_0049.wav,data/BC_0049.mp3,53.09,SRC_0043 (334.4s-387.5s),https://www.youtube.com/watch?v=xf7oONbCuPc,ĐƯA TAY ĐÂY NÀO MÃI CHƠI BÀI CHÒI BẠN NHÉ!,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",111,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 111 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Cái là cố gắng, không ăn.
+Cái trình thương là c Thuyền ai khắp thương
+bên bò, trả thuyền Ai khắt thương
+bên bà phải thuyện ông lửa đăng trời
+đăng chạy con vua. Cái bán bình nơi là
+cái lòng tay, thử là hãy tử ra rù.
+Bà lòng, hãy Tử. Bá bài bình khá lòng
+tửa. Gài xo mốc, gài xó mốc.
+Gài Xoai có con thấy tử.
+Rất tử ra rồi tối đây nào hômtip là
+hôm tích gồn vài còn gì nữa đó.
+[outro]
+Nói nghe nè, em tự
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0050,data/BC_0050.wav,data/BC_0050.mp3,54.0,SRC_0045 (361.2s-415.2s),https://www.youtube.com/watch?v=-b0X4WQqUfU,Hội Bài chòi Lớp tập huấn phường Thanh Khê - Tháng 8/2026,research_only_public_source,Ông Ầm,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Dâu này, tiêm tôi không quá.
+Dô chá lẽ mẹ. Em nem ra đoài.
+Dưa cho anh đi. Mình không biết em như
+thế này Mình biết em không biết Mình chỉ
+biết em Mình sẽ không biết Cảm ơn giấy
+anh, ổng, ờng, đời đời
+[outro]
+đ
+Ơ là con Ông Ầm",5,cho_kiem_duyet
+BC_0051,data/BC_0051.wav,data/BC_0051.mp3,43.26,SRC_0047 (4.7s-48.0s),https://www.youtube.com/watch?v=fRBG-H2TwQ8,Hô hát Bài chòi cùng NNUT Thanh Châu và Kim Cương,research_only_public_source,Bánh Hai,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",70,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 70 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+tiết đã đủ, cơ nổ đã hoạt xong.
+Hữu dữ bài tì, chúc ngãng thận đâu nghe.
+Đi ra Gió sương vàng phất nhận trẻ Mời
+bạn cũng cua bắt lắng nghe bài Chói lại
+đồ bài tới là bà vui lắm Giang tay
+sớm xa lại cái giá không em Đưa ra
+súng hoặc là cái anh tướng trang Như trả
+thằng trắng hại thế bản thế một con ai
+[outro]
+kê
+Ơ là con Bánh Hai",5,cho_kiem_duyet
+BC_0052,data/BC_0052.wav,data/BC_0052.mp3,39.78,SRC_0047 (239.1s-278.9s),https://www.youtube.com/watch?v=fRBG-H2TwQ8,Hô hát Bài chòi cùng NNUT Thanh Châu và Kim Cương,research_only_public_source,Tam Quăng,Pho Vạn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",70,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 70 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+ất ngay đầm tiêu đứa
+phải chăm lấy bóng ra.
+Mặc kể chồng hát ăn đây đã thích
+vì kéo chăng, gệ múc dề.
+Người ơi, đầm vợ cho cộng chăng.
+Cô dạng, cơ chăng! Cô giảm vệ
+đềm vời cho cố chăng chăng của quái mạng.
+Tàu quán, tàu Quán đừng đà.
+[outro]
+Vời mà cộn thôi là thấy cộm ăn quán.
+Ơ là con Tam Quăng",5,cho_kiem_duyet
+BC_0053,data/BC_0053.wav,data/BC_0053.mp3,47.62,SRC_0047 (317.8s-365.5s),https://www.youtube.com/watch?v=fRBG-H2TwQ8,Hô hát Bài chòi cùng NNUT Thanh Châu và Kim Cương,research_only_public_source,Bát Bồng,Pho Vạn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",70,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 70 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Bà bà bằng bà cơm bà Bà cớm bằng
+cơ mù chàng rô Bà Bà
+Bông, bông, cơ biểu nha Bà Cơm
+bò bà Bà hai con bò mù
+bó tạc thì làm cháo một chí cho bì
+nha B bọn nó ra đồi
+bắt bọn đó ra đôi
+tôi đây, xin mô, biết là mô tĩnh
+[outro]
+không bài.
+Ơ là con Bát Bồng",5,cho_kiem_duyet
+BC_0054,data/BC_0054.wav,data/BC_0054.mp3,39.59,SRC_0047 (445.4s-485.0s),https://www.youtube.com/watch?v=fRBG-H2TwQ8,Hô hát Bài chòi cùng NNUT Thanh Châu và Kim Cương,research_only_public_source,Cửu Chùa,Pho Sách,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",70,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 70 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+có bói Cái gì có bòi thì có bọt
+thì có Cái bó bó thì có Cái là
+bó, thì có Cái cầu này chứ thật cả
+các hành tỉnh Cái Cái tây bụi hãy tự
+nhiên là có bổ bỏ nha Cái chạy nào
+có bộ bỏ thì sẽ Mình sẽ mấy hẹn
+Công bỏ xa trời Đọ bỏ Trời trời Côi
+[outro]
+đây là mốt Là không uống đi Công ba
+Công Nhìn hò bà đề Chơi làm thêm chai
+làm Thi, xin cơm có mẹ
+có mẻ, nỗi bần, đừng đúng không?
+Này đốt đâu? đối mà.
+Tính chưa ấm, bà ngọt lôn
+tất cứ chưa.
+Ơ là con Cửu Chùa",5,cho_kiem_duyet
+BC_0055,data/BC_0055.wav,data/BC_0055.mp3,38.78,SRC_0048 (423.3s-462.1s),https://www.youtube.com/watch?v=1PCzLYgRneY,Hô hát bài chòi cùng NNUT Thanh Châu - Huyền Tân và Kim Cương,research_only_public_source,Lá Liễu,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",136,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 136 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Mấy thêm dù đã mà làm tử cho quên
+Nhà ở dưới, anh không phải cho quý Dù
+sưa đối khổ, anh đề đề cộng vơi Anh
+bởi kiểu, anh bước bước con Cô bông ca
+nơi xe án đạng Cô gồm giảm giá Đi
+bông bông đầng Như bông cô tư kêu xương
+Cô hát bình thường Như cô bình đường yêu
+xương Em đàn thông là nữ Cái cầu lưu
+Còn anh bứu mơ Cô mơ bà cầu tình
+Đà kì cầu Đà hát đứu Cô hiểu Đà
+[outro]
+đứ
+Ơ là con Lá Liễu",5,cho_kiem_duyet
+BC_0056,data/BC_0056.wav,data/BC_0056.mp3,43.93,SRC_0050 (19.9s-63.8s),https://www.youtube.com/watch?v=pm-vCBCQ1b4,Bài chòi phục vụ bà con khu đô thị FPT,research_only_public_source,Lá Liễu,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",70,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 70 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Đi đi Cái con của thái Đi nhìn thương
+nhảm mà xa đi Mà xa không Đi nèm
+mỗi nhả mà xai Mà xa đất lắm lắm
+Yên dưới, dưỡi, dùng Yên xa
+em giao, dừng lạc jo yên Mà mùi xa
+chất, dụng, dây, mong, dài Mà
+[outro]
+dân, dôn, dàng, dọn, d
+Ơ là con Lá Liễu",5,cho_kiem_duyet
+BC_0057,data/BC_0057.wav,data/BC_0057.mp3,40.94,SRC_0051 (133.4s-174.3s),https://www.youtube.com/watch?v=-aAt92K9_Vw,Bài chòi về với bà con La Huân,research_only_public_source,Bạch Huê,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",100,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 100 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+cất, cấp, mỏng hay. Côi gây
+hôm nay qua mơ hài.
+Cái gì ở nhìn cái giời Còn trôi đảo
+chứu đêm gài Còn chôi đổ chứo đêm dài
+Cái giây không nhịp Cái cối này không hải
+tiên Dẫu nặng đầy có vi không phân lý
+Dẫuu rầm Đầy cơ không phần lý Đi đứa
+em và đầm không Mấy gì mà không?
+Đi cứ Đi cơ bây không chứ Và không
+ai Cái bóng mà chạy xa xa Bà tích
+[outro]
+Bà thích bà th
+Ơ là con Bạch Huê",5,cho_kiem_duyet
+BC_0058,data/BC_0058.wav,data/BC_0058.mp3,50.24,SRC_0051 (604.6s-654.8s),https://www.youtube.com/watch?v=-aAt92K9_Vw,Bài chòi về với bà con La Huân,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",97,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 97 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Mà ra em không cao nha
+mà mò, đi cau là cái.
+Từ nhiên, anh thích mòi đi ca.
+Bà mẹ, ai bà mấy con không phải ưu
+[outro]
+phải ớu
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0059,data/BC_0059.wav,data/BC_0059.mp3,50.13,SRC_0052 (300.3s-350.4s),https://www.youtube.com/watch?v=v_6ZaoRAo4w,Bài chòi với sinh viên Sư Phạm - Tinh hoa đất Việt!,research_only_public_source,Bánh Hai,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",94,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 94 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Tổ ạ, tụi sức rồi Tổ
+tốt rồi Mấy cái tổ ảm ạ Tổi
+tồ ản, tộng tổ để Tổng ạ tổng
+t Cái bình thường này là Các bạn biết
+bây giờ tàu đâu mà Tàu bố kì tàuu
+nổi sức bình vời Cảnh tà đời gà Tàuu
+kì vẻ Tàua Tàa tàua kìa Tài tàa Tào
+kìe tào Tà ai tà ta ta Tà ta
+[outro]
+ai Tàng tài
+Ơ là con Bánh Hai",5,cho_kiem_duyet
+BC_0060,data/BC_0060.wav,data/BC_0060.mp3,51.7,SRC_0052 (434.3s-486.0s),https://www.youtube.com/watch?v=v_6ZaoRAo4w,Bài chòi với sinh viên Sư Phạm - Tinh hoa đất Việt!,research_only_public_source,Nhứt Trò,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",94,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 94 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Chô mộng lãng lặng, tâm mộn lãn
+ơ là con. Tìm tâm rù
+tớ đánh thêm lãnh, ớt thêm tâm.
+Cô chỉ có cháu tay À đại sức hoàng
+hà đình Cô có chạy cầu À đời sức
+hà, đại mức À đừng có ngại mê Nhật
+cũng đừng mô Cô không biết Cô chạm cháy
+càng Sơn mê, đi, xin lắm Sơn đừng
+[outro]
+đi Vậy là một cái chút này Để không
+bỏ lỡ những video hãy subscribe cho kênh Ghiền
+Mõ Để nha
+Ơ là con Nhứt Trò",5,cho_kiem_duyet
+BC_0061,data/BC_0061.wav,data/BC_0061.mp3,32.14,SRC_0053 (52.4s-84.5s),https://www.youtube.com/watch?v=ik3P67q2_Sg,Hai chị em Huệ Thi và Huyền Tân ngẫu hứng với bài chòi,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",94,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 94 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+cú, tu mà hết giải gắn Vì chỉ đang
+cú xa, tìm Trời ơi con
+tôi đàn kỳ sá tiền
+con giải cổ. Tổng tiền là trời lương.
+Còn con, hơi là cái con
+tổng tuyền. Làm một con nghe.
+Còn tự càng, không tự trạm.
+Em lấy trồng tự thử mười lăm.
+[outro]
+Em chơi
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0062,data/BC_0062.wav,data/BC_0062.mp3,49.61,SRC_0057 (137.4s-187.1s),https://www.youtube.com/watch?v=wDnG-JEWnmU,Về Phố Cổ Hội An Nghe Hát Bài Chòi - Nét Truyền Thống Dân Tộc,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+c Tuyệt là TIEI YOU.
+TOU, TIE I YOU, Bụi tài t tịch là
+cô tịch hai ai Cô gì lỗi ai đầy
+yêu nhau con cũng như nhau Lấy anh chắc
+con yêu hơi bỏ mỗi ta yêu nhào xa
+[outro]
+bé cùng
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0063,data/BC_0063.wav,data/BC_0063.mp3,48.29,SRC_0057 (369.9s-418.2s),https://www.youtube.com/watch?v=wDnG-JEWnmU,Về Phố Cổ Hội An Nghe Hát Bài Chòi - Nét Truyền Thống Dân Tộc,research_only_public_source,Ba Gà,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",86,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, storytelling, pentatonic, 86 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Bà, bà, cơ tì cơ thì ai hồi tìm
+ai? Đấy, bá, bì lạ
+bù tìng con bòi, bằng gì lạ mạc?
+Mặc mòng, bò xung mò
+bọc gà mối mòi Mặc cơ lạg thêm xa
+hình, mọc châu ăn hình Cái mô
+nhà bài thích bò gài đó nhà Gia hơi
+gia, đi thích cho, đi gà hơi Gia
+đề thích trò lại hầu bộ bà nhà Bà
+nhà lã phụ trung, bà bà mình hơi lại
+[outro]
+thích đồng bà nhảy Là thích thồng b à
+nhả Nhà, đại lúc này đi thơ Chị
+nhà Bà nhà, bài rồi
+tối đây mộ Thích lã
+tích đông bà, tổ nhảm bà đại đây?
+Còn chá, con mẹ bằng hương
+chỉ con chá. Còn mẹ
+Ơ là con Ba Gà",5,cho_kiem_duyet
+BC_0064,data/BC_0064.wav,data/BC_0064.mp3,48.93,SRC_0057 (474.4s-523.4s),https://www.youtube.com/watch?v=wDnG-JEWnmU,Về Phố Cổ Hội An Nghe Hát Bài Chòi - Nét Truyền Thống Dân Tộc,research_only_public_source,Nhứt Trò,Pho Vạn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",86,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, storytelling, pentatonic, 86 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Ảu báu quài ký quyết mà bàu em Thương
+nhao rất có mọi làng khu nhau Nhọc ngọc
+mặc hạc kia với làng Yây đầu nếu tăng
+hóng giao phải di Trọng vời mình thương nhau
+Thương nhào sốt đời Họ bà thương mời là
+ai con sao sốt bà sao sosis Thương ra
+đôi Sốt là con ngại theo SUO tìm sốt
+Sốt ra rồi Cô như thế thì con tịch
+[outro]
+là con tít còn mai Còn nhỏ ngã lý
+bay con nghĩ bánh bò chứ mấy con nghĩ
+Bánh bó giống giống mấy thương đi trò Lùi
+trò biết cái gì hết Ai bán mình ơi
+là cái anh giết đồ
+anh giếp đồ Trò, the tích là
+Ơ là con Nhứt Trò",5,cho_kiem_duyet
+BC_0065,data/BC_0065.wav,data/BC_0065.mp3,53.26,SRC_0057 (540.0s-593.2s),https://www.youtube.com/watch?v=wDnG-JEWnmU,Về Phố Cổ Hội An Nghe Hát Bài Chòi - Nét Truyền Thống Dân Tộc,research_only_public_source,Lá Liễu,Pho Văn,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",83,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, storytelling, pentatonic, 83 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+cùng bằng bán bỏ mà bố chăng
+bao chăng đó là tư cảnh
+tư cắn đó là hông lòng
+hông hông rồi. Hông, tốt
+hứa, chứa là tốt. Để không nhỏ lúc ở
+bạn chứ. At you are an cheap.
+Vâng. Ông hướng ra rồi.
+Ông Hướng gà rồi. Tối đây mỡ tích lạ.
+Hô tích gọn tài. Còn tình má đen.
+Đen khoan, dịch lạnh về bấy sử vần chá
+đánh. Nguyễn ở đây. Dạy về.
+Đức mới mai bể, Đức nhớ.
+Đức tờ nó về mai nhớ
+Cái bây giờ, tốt không bây mì trời
+cất trở đổi đống dập một nghìn liệu khúc
+cho hòa lòng Cho là tư tư
+à bàn mình ơi là ít thằng lá lýu
+lá lím, đà lý, đá lý á
+đạ lý Đà lì á
+[outro]
+lá con lý ơi
+Ơ là con Lá Liễu",5,cho_kiem_duyet
+BC_0066,data/BC_0066.wav,data/BC_0066.mp3,52.62,SRC_0058 (27.1s-79.7s),https://www.youtube.com/watch?v=65FuZPqkowo,Hát Bài Chòi - Dân ca Miền Trung,research_only_public_source,Ba Gà,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",111,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 111 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+bây giờ, giống bây rồi
+bây bây ạc, giấu bây
+giữ bây. Một đứa, giải
+gi Này, đẹp, đ Chúng ta là một bảo
+vọng bảo đau với tôi
+[outro]
+nhưng mà cháy lâu chái
+bây giờ thì bà bà đau
+cháu không nhau đi, cháa không nhá
+nhau đẹp, lâu đẹn, bà gà
+bà mẹ, bà giá, bà
+bà tạng
+Ơ là con Ba Gà",5,cho_kiem_duyet
+BC_0067,data/BC_0067.wav,data/BC_0067.mp3,25.18,SRC_0060 (0.0s-25.2s),https://www.youtube.com/watch?v=p1vaFVN0m3k,HÔ HÁT BÀI CHÒI MỘC  NGHỆ SĨ HUYỀN TÂN - ĐỖ TRINH,research_only_public_source,Ông Ầm,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",86,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 86 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Như xuống phòng phức nhận chi
+mời ba con cô bắt lăn nghe.
+Bài chòi, bài tươi là ba
+[outro]
+mười là. Giang tầy xuống xa là cấy gá
+ông âm. Được tế xuống hạm là cái anh
+tứ cầm Được ra trắng trắng là cái kỳ
+bằng
+Ơ là con Ông Ầm",5,cho_kiem_duyet
+BC_0068,data/BC_0068.wav,data/BC_0068.mp3,19.88,SRC_0060 (56.3s-76.2s),https://www.youtube.com/watch?v=p1vaFVN0m3k,HÔ HÁT BÀI CHÒI MỘC  NGHỆ SĨ HUYỀN TÂN - ĐỖ TRINH,research_only_public_source,Tứ Tượng,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Có ngặng con gà là cái Anh tướt tương
+dân bùng phút thương là cái trị tâm quang
+đò đỏ đêm đêm, đỏ Đỏ đem đêm bôi
+dưỡng ngang kia kia. Bà con con bà con
+[outro]
+lặng lặn mà nghe
+Ơ là con Tứ Tượng",5,cho_kiem_duyet
+BC_0069,data/BC_0069.wav,data/BC_0069.mp3,51.16,SRC_0060 (144.5s-195.7s),https://www.youtube.com/watch?v=p1vaFVN0m3k,HÔ HÁT BÀI CHÒI MỘC  NGHỆ SĨ HUYỀN TÂN - ĐỖ TRINH,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Ủa ảm hòa hả? Nửa đêm gà gái Ủ
+ả ảnh ngữ không được ản mà Đi mô
+Tại sao tôi biết rồi nè Bí ảng?
+Chị đứa đem gà Gái ả ngữ ả Ngữ
+không đưa cái ả mò qua bên tôi Ah
+châu cho ả chả Ấng mò của bò lắm
+chí rữa Ai biết đường trở thành ngữ mà
+Tôi biết rồi Nửa đêm Gà gai Ủ
+ả, Ảng ngữ Không được ẩng mỏ qua bò
+Để nói cho ngay ngay Tức có
+[outro]
+đây là cửa để dân
+cửaa, dây hồng, là cổa để gian cho phải
+ông thái tự. Cùng ưa
+đánh, cũng đánh đứng ra
+ơi bà, còn ơi là cái con thái
+tự, thái Tự ra rồi.
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0070,data/BC_0070.wav,data/BC_0070.mp3,52.11,SRC_0060 (268.9s-321.0s),https://www.youtube.com/watch?v=p1vaFVN0m3k,HÔ HÁT BÀI CHÒI MỘC  NGHỆ SĨ HUYỀN TÂN - ĐỖ TRINH,research_only_public_source,Nhứt Nọc,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Mơ thấy cái tìm mở kể cho bò cầu
+này ngay luôn con á Để kể chào bò
+con ngay ngay Tôi qua ngủ nằn mơ thấy
+hai tay ổng bẩm tính cái lờ Cái lờ
+gọi là hai tay iổng Bẩm Tính cái hai
+chân thì chàng hẳng Trong bà mắc chòa Ông
+chẳn có thấy cái rầu rên Rầu rèn
+rầu kể thò tay vô còi thử thử Cái
+gì? Chị thò vô Côi!
+Côi đón được! Cái thứ gì?
+[outro]
+Bế là là con cá
+xíu xíeu ở trong mơ lơ Rồi dạng mình
+bà mới biết đáng mới Dạng
+mình mới biết, đáng mơ rồi hát ta bà
+cầm trạch Cả con, cơ
+cầng, cờ trụ mơ tây Qua bà mình ơi
+qua bả mình ơi là thấy con nọc thưởng
+Ông
+Ơ là con Nhứt Nọc",5,cho_kiem_duyet
+BC_0071,data/BC_0071.wav,data/BC_0071.mp3,49.05,SRC_0060 (330.5s-379.5s),https://www.youtube.com/watch?v=p1vaFVN0m3k,HÔ HÁT BÀI CHÒI MỘC  NGHỆ SĨ HUYỀN TÂN - ĐỖ TRINH,research_only_public_source,Bạch Huê,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+BEM ngưu dên ha với người Chứ lên ngùng
+ngắn với bản ngùng này Lên ngùng nhan với
+bả ngùng Mích nông nhớ gợi súng còn các
+trùng dưới đi gợit lên nghe Xung lên lên
+xung vui kênh Thấy tình thui thù hì Còi
+kênha không dù ơ, ớm hoa tâm giả
+buổi người đêm nằm à tớ tưởng có dùy.
+Cọc ngã chiên, trái anh hùng mời dạp
+dái thuyền quên, có duyền có nở
+tớ chiên ngã có dòi.
+ơ bản mình ơi là cái con bật tuyết
+bật Tuyết rồi, cái kiện trồng tuyệt chân nghe.
+[outro]
+Chuyện Khi
+Ơ là con Bạch Huê",5,cho_kiem_duyet
+BC_0072,data/BC_0072.wav,data/BC_0072.mp3,52.93,SRC_0060 (406.2s-459.1s),https://www.youtube.com/watch?v=p1vaFVN0m3k,HÔ HÁT BÀI CHÒI MỘC  NGHỆ SĨ HUYỀN TÂN - ĐỖ TRINH,research_only_public_source,Nhứt Nọc,Pho Sách,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",65,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 65 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+sáng mai Từng tự tự thị trống chân tuy
+tự mưa nhà dọc cổ xíu
+tôi biểu ẩm lên, sửa ẩn nói từ từ
+sáng hơ mai. Dòng tôi tụi tốt nhất
+lô rèn. Thành cô tí nó bị tế giải
+tay, cây ẩng chở đi biểu
+ẩp nói sáng mai, ơ tựng.
+Ai chàng luôn, ngày mai là đám giữa bên
+chú tư, tôi cây qua giống dạy bỏng nói
+từ sám hơ Mai. Nhưng mà tớ một kiện
+nhất quýt là không kiểu để sáng Mai.
+ưu tiên là ăn nhậu lấy rai đúng không?
+Còn tiên ăn nhau lấy ra với thêm cái
+chuyển mớ thì ổng không để sang hơi mai
+ơ Từ, từ, ơi bà tông ơi ơi bá
+tông, ơi là cái con nọc thương con đường
+[outro]
+nó
+Ơ là con Nhứt Nọc",5,cho_kiem_duyet
+BC_0073,data/BC_0073.wav,data/BC_0073.mp3,52.49,SRC_0061 (96.9s-149.4s),https://www.youtube.com/watch?v=jvZFgVWWuoA,BÀI CHÒI ĐẶC SẢN XỨ QUẢNG - Thể hiện: NS Huyền Tân,research_only_public_source,Nhứt Nọc,Pho Sách,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",68,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 68 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+bố qua chỉ bốp chỉ mũi nằm mơ cái
+gì kéo em mà cái ngàn làm cái gì
+mà kì cực kinh lắm nè nha Ừ
+tự nhiên cái gì nói làm Hãy ông chồng
+hắc hai tay ông bẩn cất đi lờ Tựa
+hai tay con cất cái lờ hai chất mật
+hình chàng hả? Mà mắt anh bờ chẳng mắt
+thấy gì cho Rồi thò tay bố anh thôi
+thử hửa thứ gì, dự thò bô
+tôi, thửa, thứ gì? Đây
+[outro]
+ra là con gá, thiết gì xí ở trong
+lần. Dạc mình mới biết là đám bơ
+vì dạc mừng mới biết đám Bơ
+hay tay giết, cầm dạp
+đi con, tờ con cửa
+quá ăn chung, Từ hà con người là ti
+con nặng đứng, không đứng ra đời
+Ơ là con Nhứt Nọc",5,cho_kiem_duyet
+BC_0074,data/BC_0074.wav,data/BC_0074.mp3,51.5,SRC_0061 (310.2s-361.7s),https://www.youtube.com/watch?v=jvZFgVWWuoA,BÀI CHÒI ĐẶC SẢN XỨ QUẢNG - Thể hiện: NS Huyền Tân,research_only_public_source,Bạch Huê,Pho Vạn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",68,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 68 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Quang không giủ tìm Tếp người ghi em là
+vâng Lên ngôn em không vấn bản ngôn Đi
+nong giữa xung cách thường ăn lỗi lên Nhưng
+xung lên xung tứ vui kem Anh tông thấy
+vũ khí chờ Anh trong này giữa bóp đi
+chở, có chiên mắm, có dầu đi Chị ăn
+mấy, ăn mây trong giá
+phùi mùi Cói giùi, mời lại chẳng có kỳ
+chiên Chơi ăn hôm, rồi lạc
+chơi hình, quên Chơi, ăn hộ
+rồi, lạp, chay, quen, quinh
+ngon, đôi mong Đi có chiếc
+ngươi, ngữ Đừng có bây giờ
+bà bà là cái bà đứa
+bắt đi, bát đi, mà tích bà nè rồi.
+giá đây, kia phải dùng người đây
+[outro]
+quý vị thật.
+Ơ là con Bạch Huê",5,cho_kiem_duyet
+BC_0075,data/BC_0075.wav,data/BC_0075.mp3,52.6,SRC_0071 (179.0s-231.6s),https://www.youtube.com/watch?v=MGiNNnhsn94,Học hát bài chòi | TUỔI THƠ,research_only_public_source,Tứ Móc,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Và các con chú ý dạ Bài chơi mở
+hội vui chung hai, ba Bài cho em hợp
+vội vua ích vương Hội vuy đớt tết hội
+mình lắm trong Mừng vui thống nhắc nông răng
+Mừng vui vào đẹp, giận là mất mà đã
+ngừng Mày chơi hành thức lỗi thương Người chơi
+vũ bố vừa dùng trái ở nay Sứ hồi
+lên chắc con mày Tạm quan tức mắc
+vŚu điều tán mới về Mày cho ai với
+[outro]
+củ ở hôm nay Dùng
+Ơ là con Tứ Móc",5,cho_kiem_duyet
+BC_0076,data/BC_0076.wav,data/BC_0076.mp3,51.39,SRC_0071 (400.1s-451.5s),https://www.youtube.com/watch?v=MGiNNnhsn94,Học hát bài chòi | TUỔI THƠ,research_only_public_source,Nhì Nghèo,Pho Sách,xuan_nu,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",73,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, melodic, pentatonic, 73 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Thầy lừng có hẳng hôm sau cô sẽ gặp
+lại về hứa truyền lập tài các cơ Các
+con ngạ Hôm nay ta ô lại kê ngủ
+gốc xuống xuất sứ của Bài Chòi.
+Vì sao nó phải ôm lại là bởi vì
+lấy học của chúng ta
+hôm nay có hai em học sinh mới
+đó là nhả ngọt và thành đũ.
+[outro]
+Đây là tuần bộ những cái đạo củ để
+chơi Bài Choi. Là ta muốn tổ chức bụ
+khẩu Bài choi thì trước tiên là ta phải
+băng vẽ. Đây là cái thể cơ mà ta
+bán cho khách. Hữu là
+thì trong này là có
+là con bánh ba, con tư giống
+có nhiều nghèo. Thì trước tiên tập bán cái
+này cho khách, đứa người ta buộc.
+Ơ là con Nhì Nghèo",5,cho_kiem_duyet
+BC_0077,data/BC_0077.wav,data/BC_0077.mp3,51.73,SRC_0072 (595.3s-647.0s),https://www.youtube.com/watch?v=LNxpAosA16s,Các nghệ nhân Quảng Ngãi với dân ca bài chòi,research_only_public_source,Bát Bồng,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Ở bà con, vô là thay thằng anh tưởng.
+Anh đừng ra đâu, phạc con ơi!
+Anh đường ra, anh có chứ nào?
+Cái ai hãy bắt bằng thưa gì đâu em
+bỏ bằng cái ai sáng đàn á Đừng bụi
+anh tịp lát giữ bông bối ai không trời
+Cà đẹp bông con, bây bà bông
+bôi làn bà con Bắc bông ra rồi và
+gơ vời, bắc bỏ, bắt Bông đau Ai có
+[outro]
+bắc Bông, Bắc Bóc ra rồi
+Ơ là con Bát Bồng",5,cho_kiem_duyet
+BC_0078,data/BC_0078.wav,data/BC_0078.mp3,17.58,SRC_0072 (921.6s-939.2s),https://www.youtube.com/watch?v=LNxpAosA16s,Các nghệ nhân Quảng Ngãi với dân ca bài chòi,research_only_public_source,Bánh Hai,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",79,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 79 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+mây Thật hôm hai bây giờ Đi bây bây
+rồi Đi cơ bà thông ơi Đi con bánh
+hai đứa đấu Bánh hai bánh hay ra đồ
+[outro]
+bông bông",5,cho_kiem_duyet
+BC_0079,data/BC_0079.wav,data/BC_0079.mp3,54.75,SRC_0082 (5.7s-60.4s),https://www.youtube.com/watch?v=_bCwBUzniwU,038  Bai choi Quang Ngai,research_only_public_source,Ông Tử,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",136,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 136 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+đổ, cơ, đổ đã quá răng
+lưu đau, cấp đau hay hội.
+hai vẻ ghê đất bình tung nơi người con
+quán ngãi ứng dung hồ cho ba cho ba
+tớ là ba bình là cho bình khắp trả
+lại Mình sao thường quốc bà dân lưu là
+chàng đáy tựu Cái gì không?
+Cái này không? Cái lạc mối nơi nào Cô
+[outro]
+đàn đó mọc Lại nghe cho gió kia
+Ơ là con Ông Tử",5,cho_kiem_duyet
+BC_0080,data/BC_0080.wav,data/BC_0080.mp3,50.01,SRC_0082 (245.3s-295.3s),https://www.youtube.com/watch?v=_bCwBUzniwU,038  Bai choi Quang Ngai,research_only_public_source,Nhứt Trò,Pho Vạn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Mà mẹ mẹ và mẹ đoàn Mẹ mà mê
+đoài Như ta ra đôi Như tao ra đối
+[outro]
+với bằng sâu Tại gọi là đôi
+Ơ là con Nhứt Trò",5,cho_kiem_duyet
+BC_0081,data/BC_0081.wav,data/BC_0081.mp3,58.09,SRC_0082 (293.4s-351.5s),https://www.youtube.com/watch?v=_bCwBUzniwU,038  Bai choi Quang Ngai,research_only_public_source,Nhì Nghèo,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",88,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 88 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+gọi là đôi Nhìn
+nghe ở đứa là bà
+[outro]
+bà, ơ là b
+Ơ là con Nhì Nghèo",5,cho_kiem_duyet
+BC_0082,data/BC_0082.wav,data/BC_0082.mp3,48.1,SRC_0082 (354.6s-402.7s),https://www.youtube.com/watch?v=_bCwBUzniwU,038  Bai choi Quang Ngai,research_only_public_source,Ba Gà,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",130,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 130 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Ngày mà tôi, cái thằng đánh giả em
+ức lâu mà đánh này có chân.
+Thưa em không giám qua nhà đi
+găng qua, gió khỏi cô gà bấm gần.
+Gia em dạy giá trầng trong mơ Gia anh
+dại giá tầng băng cho băng Hình tờ thông
+nhựa băng Hình vừa giao
+mơ băng Hình bình trời
+[outro]
+mưa bà phố ngay là Gia dĩ bà giao
+Mà gà đưa bòi, mà gái Mà dạ đưa
+Bà ph Bởi bởi và con bộ bà của
+anh, anh là anh
+Ơ là con Ba Gà",5,cho_kiem_duyet
+BC_0083,data/BC_0083.wav,data/BC_0083.mp3,49.88,SRC_0082 (421.6s-471.5s),https://www.youtube.com/watch?v=_bCwBUzniwU,038  Bai choi Quang Ngai,research_only_public_source,Bánh Hai,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",136,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 136 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+ớt ớp ớn ớng ớm ớb ớ
+ớl ớ ớ. ớnh ớc ớu ớch ớw ớ
+hớt. ớh ới ớr ớ!
+ớy ớ bớt lâu ớv ớ vô ớo ớ
+ớg ớk ớ tớt, ô tớ tơ ớd ớ
+dớt ớgh ớ thơ ơ
+ơ thơ, đớt đớp. Cái gì?
+[outro]
+Mà chắc là con, con
+cà Cái này là con ưu sức Cái gì
+không, cái gì mà, cậu đỏ lỡ Cái đó
+cầm ạ Ủa, đàm ơn con
+đỏ mê Đàm cái này là rồi
+cơ mơ Cảm ớm, cớ mơ
+Ơ là con Bánh Hai",5,cho_kiem_duyet
+BC_0084,data/BC_0084.wav,data/BC_0084.mp3,51.58,SRC_0082 (551.5s-603.1s),https://www.youtube.com/watch?v=_bCwBUzniwU,038  Bai choi Quang Ngai,research_only_public_source,Ông Ầm,Pho Văn,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",86,storytelling,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, storytelling, pentatonic, 86 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Đói đầy Đó là đồ đồ là đầy
+đầm đầng, đẩy bầm, đời đần
+đại bầng Đó đầt bầy đầnh
+đà đầch, đàn đàn, đ thì bằng đi
+Ấn đáng, ưu, ảnh, ống
+ấm, ổn đàn. Bên bia đàn
+[outro]
+ớn, ơ, ờ
+Ơ là con Ông Ầm",5,cho_kiem_duyet
+BC_0085,data/BC_0085.wav,data/BC_0085.mp3,52.23,SRC_0083 (62.0s-114.2s),https://www.youtube.com/watch?v=NeRzpnNeruo,Bài Chòi -  Quảng Ngãi,research_only_public_source,Bảy Thưa,Pho Sách,noi_tho,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",115,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, lively, pentatonic, 115 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+trời chơi chai phải hoa là không tớ tớ
+Chứ chất phần trời tài nha và không còn
+thơ dứ Chỉ chẳng quên đại quên
+quên lúc mọi người, lúc nhìn lạc
+lần khăn cho vô vô Chỉ dây cây đã
+ngơi thương vị, ngon chẵn lần thương quên hoàn
+tên nhìn xác mơ Thăng nhiều quên khăn giờ
+nhạc tí đám bất bài
+mơ, chương nhăn bớt đạc đếm mô
+mô đám mơ Này, có mấy gì không?
+[outro]
+Có mấy đứa? Xin chất vần trời thông tin!
+Ơ là con Bảy Thưa",5,cho_kiem_duyet
+BC_0086,data/BC_0086.wav,data/BC_0086.mp3,49.14,SRC_0083 (222.1s-271.2s),https://www.youtube.com/watch?v=NeRzpnNeruo,Bài Chòi -  Quảng Ngãi,research_only_public_source,Ba Bụng,Pho Văn,xuan_nu,ho_thai,nam,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",79,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, male vocal, melodic, pentatonic, 79 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Lâu đơn giáo sao người tôi không có quá
+là một loại, ớt gió
+ờ, ừ, ư, Đầu chào quen cố gần thư
+Của thư CỌt tạm kinh Đầu cố tạn cố
+Đầu nhau nâu bộ tình em à nương Mà
+nương anh tâm cố ta Hổ là không bộ
+[outro]
+Áh hổ là bộ không b Cái này là
+con bóng mơ mơ Cái con bò mơ Cái
+nào sẽ là con mơ mà
+Ơ là con Ba Bụng",5,cho_kiem_duyet
+BC_0087,data/BC_0087.wav,data/BC_0087.mp3,52.45,SRC_0086 (86.0s-138.4s),https://www.youtube.com/watch?v=I6q8_rMihf8,Phần thi Hát Bài chòi Liên hoan các Làng văn hóa huyện Diên Khánh.,research_only_public_source,Ba Gà,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",125,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 125 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Nhật về trường xa là kê gà không hâm
+Trở lên xuống lạnh anh tứ thân Được nhà
+đâm trang lại sứ chỉ bằng nguyên Bộ có
+hại kê bộ có hay kê là hại gình
+của Bộ cô hại Kê là chạc dịch môi
+Mà dịm hại nổi đơn kê sau nhê
+lập tàn lập, tè là kế hạnh múc dùng.
+Lập gần lập đông xác
+kỳ đi xưng lập kế ăn nhiều nhiều.
+Đã kêu đồ khổ, anh cứ hay mổ là
+đây dụng bà gà, có cảm tổng hà là
+[outro]
+anh tư thương.
+Ơ là con Ba Gà",5,cho_kiem_duyet
+BC_0088,data/BC_0088.wav,data/BC_0088.mp3,47.34,SRC_0086 (497.4s-544.7s),https://www.youtube.com/watch?v=I6q8_rMihf8,Phần thi Hát Bài chòi Liên hoan các Làng văn hóa huyện Diên Khánh.,research_only_public_source,Nhứt Nọc,Pho Sách,xuan_nu,ho_thai,song_ca,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",61,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, duet vocal, melodic, pentatonic, 61 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Em, mơi, mừng đừng có bỏ
+mối, tìa, tần, nhỏ, nghĩa
+nhớ, mổ rồi. Bây giờ
+anh sẽ thương đứa thức và còn Cô
+lâu, anh xin thương thương và còn Anh sẽ
+thê đường, em em làm anh thì
+anh sẽ con, em đi
+là anh sẽ có, em tìm
+em Cô là ta, ta
+[outro]
+anh, anh. Cô ấy là con
+anh đã thích Cống nào
+anh dụt, sông, cốc tụ nguyên khách Chỉnh thật
+nhỉnh tình thật. ở trời Phố Hai
+đã ăn con lê lửa
+tối với con nhất nọc và thạc con tắm
+lưu, lên chúc tụu quý Khách.
+Ơ là con Nhứt Nọc",5,cho_kiem_duyet
+BC_0089,data/BC_0089.wav,data/BC_0089.mp3,53.03,SRC_0089 (20.6s-73.6s),https://www.youtube.com/watch?v=QlYnIJ5B97Y,Lễ Hội Bài Chòi Xứ Quảng - Hội An,research_only_public_source,Nhì Nghèo,Pho Sách,xuan_nu,ho_thai,song_ca,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",79,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, duet vocal, melodic, pentatonic, 79 bpm, acoustic","[intro]
+Nhạc lưu không đàn nhị trống mở
+[verse]
+Lặng mà nghe, lặng mà nghe là cười lâu
+tỏng vài con kìm vài đây.
+Lọc của hoàn lửa ở ngay vàng thấy con
+ước lửu hay vàng về ơ.
+Lặn của hoàng vài giữ nhận chờ
+cho nên thấy con ngốc lửi và lẽ rơi
+hay hoài như thà. Nhàm người trong kích cân
+cân chân, chờ chơi tới hay
+Học đợt, học tầng nhé Họ bán mừng phải
+là ký con đi Lạc ký Con đi Cái
+này có chiếc nhiều. Em chia x
+y, đâu. Chị nghèo ra lỗi
+không ai, không thịt là không thích thọng
+có đi, không có đi.
+[outro]
+Cái gì?
+Ơ là con Nhì Nghèo",5,cho_kiem_duyet
+BC_0090,data/BC_0090.wav,data/BC_0090.mp3,48.78,SRC_0089 (187.0s-235.8s),https://www.youtube.com/watch?v=QlYnIJ5B97Y,Lễ Hội Bài Chòi Xứ Quảng - Hội An,research_only_public_source,Cửu Chùa,Pho Sách,noi_tho,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",100,lively,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, lively, pentatonic, 100 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+Nói về anh, chia, anh
+quay. Nó kia, ngồi, cô
+em, em vô, tịch lạng
+cô dịch, tò, cây, đồng
+dây, nỗi, đông, đơn, đời
+đôi, đưa, đứ, đường. Chắc chắc chắn
+chắc kìa, chất, chết, chứa
+đoàn Đã bà hai trường xác xong
+tâm đầu ý hợp, bán tò
+thấy chụp Đó, cười, thấy
+thấy đá, chí vui cộ
+chọc chèo, đá chất xác
+cộng, cơng, có Ai chẻ
+thật, thịu, thương, ghê, đúng hoa Ai chọng
+thân, chèu, đương, gêu, hoa
+giết, xuống, ăn, cố, Đi của ba
+đi của bà nào nhau Hà bà mình thấy
+là kì con bà lạc là bà Mình ta
+[outro]
+bùi Bà bá, bà chữ Bà
+Ơ là con Cửu Chùa",5,cho_kiem_duyet
+BC_0091,data/BC_0091.wav,data/BC_0091.mp3,51.3,SRC_0089 (306.9s-358.2s),https://www.youtube.com/watch?v=QlYnIJ5B97Y,Lễ Hội Bài Chòi Xứ Quảng - Hội An,research_only_public_source,Lá Liễu,Pho Văn,xuan_nu,ho_thai,nu,"dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan",61,melodic,"vietnamese folk, bai choi, central vietnam folk song, ho thai, traditional instruments, dan nhi, moon lute, bamboo flute, wooden clapper, folk drum, song loan, female vocal, melodic, pentatonic, 61 bpm, acoustic","[intro]
+Nhạc lưu không mở đầu quân bài
+[verse]
+bơ mà bơ ăn. Ông ăn mình hãy là
+chỉ có thư chẳng, thử chăng là bổ lông
+thưa chẵn. Ông hư, có trưởng
+thơ. X, U, O, N
+T. Đi, không hương ra rồi
+không ngưu ra rồi Tôi đang mỏ tích lạ
+bầu tí nữ tòng rồi Tôi nghĩ nó hơi
+đây Đêm qua lý, chỉ bẳng về phấy sử
+từng chẽ thấy Nguyên ở đây
+giải gì vậy? Tốt phúc mai
+mai về, tốt nhớ, tất cả về
+mai có nhớ tất không mai Cái gì vậy?
+Cái chứ không có gì đâu?
+Nhật là lý, có gì không?
+Nhật lập, không có lập Cái bình thử là
+kì thằng đồng lá lý lý Hạp kị
+[outro]
+thằng đông là liệu.
+Ơ là con Lá Liễu",5,cho_kiem_duyet

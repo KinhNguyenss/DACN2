@@ -1,0 +1,530 @@
+[
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=BEG1S_0IXbs",
+    "title": "Quân bài Tứ Cẳng - hô hát bài chòi",
+    "platform": "youtube_ytsearch",
+    "reason": "blocked_video_id:BEG1S_0IXbs",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:20Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=D2l2m8Mj6UA",
+    "title": "Dân ca bài chòi MỪNG NGÀY THỐNG NHẤT - Sáng tác: Nghệ sĩ ưu tú Đỗ Linh, Trình bày: Nghệ sĩ Huyền Tân",
+    "platform": "youtube_ytsearch",
+    "reason": "non_card_drama_or_talk:s[aá]ng\\s*t[aá]c\\s*:",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:12:20Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=-SsMkMso9eY",
+    "title": "Ngẫu Hứng Bài Chòi - Tố My I St: Phạm Hồng Biển I Version live sân khấu",
+    "platform": "youtube_ytsearch",
+    "reason": "blocked_video_id:-SsMkMso9eY",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:20Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=6oR4kIBytjw",
+    "title": "BÀI CHÒI PHÚ YÊN - TUẦN VĂN HÓA DU LỊCH PHÚ YÊN 2024",
+    "platform": "youtube_ytsearch",
+    "reason": "blocked_video_id:6oR4kIBytjw",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:24Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=yr3Kfwb3zH0",
+    "title": "Dân ca bài chòi Quảng Ngãi thắm tình vào xuân ||Sáng tác: Quang Kỳ - Trình bày: Huyền Tân||",
+    "platform": "youtube_ytsearch",
+    "reason": "non_card_drama_or_talk:s[aá]ng\\s*t[aá]c\\s*:",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:12:28Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=hDmWRw_v6PY",
+    "title": "LIÊN KHÚC DÂN CA: HÒ MÀI DỪA/HÒ TÁT NƯỚC/HÒ BA LÝ - ĐOÀN NTQC TỈNH BÌNH ĐỊNH",
+    "platform": "youtube_ytsearch",
+    "reason": "uncurated_missing_baichoi_signal",
+    "matched_rule": "uncurated_missing_baichoi_signal",
+    "logged_at_utc": "2026-11-28T10:12:28Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=985SN3y6AdQ",
+    "title": "HỘI BÀI CHÒI CỔ DÂN GIAN . TẠI KHÁNH HÒA",
+    "platform": "youtube_ytsearch",
+    "reason": "uncurated_news_or_vlog:du lich",
+    "matched_rule": "uncurated_news_or_vlog",
+    "logged_at_utc": "2026-11-28T10:12:30Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=G49LDvEBYDI",
+    "title": "bài chòi Khánh Hoà- trích đoạn Tiếng Trống Mê Linh- GTHV 2022",
+    "platform": "youtube_ytsearch",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:12:30Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=pT6Uc1KVhwA",
+    "title": "VỞ DÂN CA KỊCH BÀI CHÒI MINH THỀ PHẦN 2 - NHÀ HÁT NGHỆ THUẬT TUYỀN THỐNG KHÁNH HÒA",
+    "platform": "youtube_ytsearch",
+    "reason": "non_card_drama_or_talk:\\bca\\s*k[iị]ch\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:12:30Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=HnKXUV66NAQ",
+    "title": "Girl Sings Hoi An Hoi An song, Quang Nam listens to love",
+    "platform": "youtube_ytsearch",
+    "reason": "uncurated_missing_baichoi_signal",
+    "matched_rule": "uncurated_missing_baichoi_signal",
+    "logged_at_utc": "2026-11-28T10:12:34Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=L_c7l14-ksw",
+    "title": "Cơn lốc đời người - Phần 1 10-05-2023 - 379 lượt xem Cơn lốc đời người - Phần 1",
+    "platform": "baichoikhanhhoa_youtube",
+    "reason": "blocked_video_id:L_c7l14-ksw",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:56Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=4nZy0K80ans",
+    "title": "Cơn lốc đời người - Phần 2 10-05-2023 - 413 lượt xem Cơn lốc đời người - Phần 2",
+    "platform": "baichoikhanhhoa_youtube",
+    "reason": "blocked_video_id:4nZy0K80ans",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:57Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=lERizPkMUCg",
+    "title": "Cơn lốc đời người - Phần 3 10-05-2023 - 416 lượt xem Cơn lốc đời người - Phần 3",
+    "platform": "baichoikhanhhoa_youtube",
+    "reason": "blocked_video_id:lERizPkMUCg",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:57Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=4jEM5xcFth4",
+    "title": "Cơn lốc đời người - Phần 4 10-05-2023 - 403 lượt xem Cơn lốc đời người - Phần 4",
+    "platform": "baichoikhanhhoa_youtube",
+    "reason": "blocked_video_id:4jEM5xcFth4",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:58Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=mbICyp6HcbY",
+    "title": "Cơn lốc đời người - Phần 5 10-05-2023 - 405 lượt xem Cơn lốc đời người - Phần 5",
+    "platform": "baichoikhanhhoa_youtube",
+    "reason": "blocked_video_id:mbICyp6HcbY",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:12:58Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/hoi-thao-de-doc-trinh--phong",
+    "title": "Hội thảo Đề đốc Trịnh Phong 10-05-2023 - 410 lượt xem Hội thảo Đề đốc Trịnh Phong",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bh[oộ]i\\s*th[aả]o\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:05Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/hoi-thao-khoa-hoc-ung-dung-cntt-de-quan-ly-csdl-nghe-thuat-bai-choi-o-khanh-hoa---phan-1",
+    "title": "Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 1 06-11-2023 - 1805 lượt xem Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 1",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bh[oộ]i\\s*th[aả]o\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:06Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/hoi-thao-khoa-hoc-ung-dung-cntt-de-quan-ly-csdl-nghe-thuat-bai-choi-o-khanh-hoa---phan-2",
+    "title": "Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 2 06-11-2023 - 1786 lượt xem Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 2",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bh[oộ]i\\s*th[aả]o\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:06Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/hoi-thao-khoa-hoc-ung-dung-cntt-de-quan-ly-csdl-nghe-thuat-bai-choi-o-khanh-hoa---phan-3",
+    "title": "Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 3 06-11-2023 - 1766 lượt xem Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 3",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bh[oộ]i\\s*th[aả]o\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:06Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/hoi-thao-khoa-hoc-ung-dung-cntt-de-quan-ly-csdl-nghe-thuat-bai-choi-o-khanh-hoa---phan-4",
+    "title": "Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 4 06-11-2023 - 1785 lượt xem Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 4",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bh[oộ]i\\s*th[aả]o\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:07Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/hoi-thao-khoa-hoc-ung-dung-cntt-de-quan-ly-csdl-nghe-thuat-bai-choi-o-khanh-hoa---phan-5",
+    "title": "Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 5 06-11-2023 - 1782 lượt xem Hội thảo khoa học Ứng dụng CNTT để quản lý CSDL nghệ thuật Bài chòi ở Khánh Hoà - Phần 5",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bh[oộ]i\\s*th[aả]o\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:08Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/le-vieng-tham-mieu-lang-mo-nha-ho-toc-trinh-phong-nguyen-khanh",
+    "title": "Lễ viếng thăm miếu lăng mộ nhà họ tộc Trịnh Phong Nguyễn Khanh 10-05-2023 - 404 lượt xem Lễ viếng thăm miếu lăng mộ nhà họ tộc Trịnh Phong Nguyễn Khanh",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bl[eễ]\\s*vi[eế]ng\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:10Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=FZF2bPUNLos",
+    "title": "Nghệ nhân nhân dân Trần Rí - Độc Tấu Hát Bài Chòi 2022 08-05-2023 - 3328 lượt xem Độc Tấu Hát Bài Chòi 2022",
+    "platform": "baichoikhanhhoa_youtube",
+    "reason": "blocked_video_id:FZF2bPUNLos",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T10:13:14Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/nghe-nhan-nhan-dan-tran-ri---trich-doan-bai-choi-cach-mang-nu-anh-hung-nguyen-thi-van",
+    "title": "Nghệ nhân nhân dân Trần Rí - Trích đoạn bài chòi Cách Mạng Nữ Anh Hùng Nguyễn Thị Vân 06-05-2023 - 3283 lượt xem Trích đoạn bài chòi Cách Mạng Nữ Anh Hùng Nguyễn Thị Vân",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:15Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/nghe-nhan-nhan-dan-tran-ri---trich-doan-bai-choi-tong-dien-phi-long",
+    "title": "Nghệ nhân nhân dân Trần Rí - Trích đoạn Bài chòi Tống Diễn Phi Long 06-05-2023 - 3250 lượt xem Trích đoạn Bài chòi Tống Diễn Phi Long",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:16Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/nghe-nhan-nhan-dan-tran-ri---trich-doan-hoang-lam-tong-tho-nan",
+    "title": "Nghệ nhân nhân dân Trần Rí - Trích đoạn Hoàng Lâm Tòng thọ nạn 06-05-2023 - 3360 lượt xem Trích đoạn Hoàng Lâm Tòng thọ nạn",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:16Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/nghe-nhan-nhan-dan-tran-ri---trich-doan-lam-khanh-xuan-nuong",
+    "title": "Nghệ nhân nhân dân Trần Rí - Trích đoạn Lâm Khanh Xuân Nương 06-05-2023 - 3319 lượt xem Trích đoạn Lâm Khanh Xuân Nương",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:17Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/nghe-nhan-nhan-dan-tran-ri---trich-doan-quan-cong-pho-nhi-tau",
+    "title": "Nghệ nhân nhân dân Trần Rí - Trích đoạn Quan Công phò nhị Tẩu 06-05-2023 - 3236 lượt xem Trích đoạn Quan Công phò nhị Tẩu",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:18Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/nghe-nhan-nhan-dan-tran-ri---trich-doan-tam-ha-nam-dan-quan-bao",
+    "title": "Nghệ nhân nhân dân Trần Rí - Trích đoạn Tam Hạ Nam Đàn Quân Bảo 06-05-2023 - 3481 lượt xem Trích đoạn Tam Hạ Nam Đàn Quân Bảo",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:19Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/nghe-nhan-nhan-dan-tran-ri---trich-doan-thoai-khanh-chau-tuan",
+    "title": "Nghệ nhân nhân dân Trần Rí - Trích đoạn Thoại Khanh Châu Tuấn 06-05-2023 - 3217 lượt xem Trần Rí - Trích đoạn Thoại Khanh Châu Tuấn",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\btr[ií]ch\\s*[dđ]o[aạ]n\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:20Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/noi-dau-tinh-me---phan-1",
+    "title": "Nỗi đau tình mẹ - Phần 1 11-05-2023 - 3201 lượt xem Nỗi đau tình mẹ - Phần 1",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:n[oỗ]i\\s*[dđ]au\\s*t[iì]nh\\s*m[eẹ]",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:23Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/noi-dau-tinh-me---phan-2",
+    "title": "Nỗi đau tình mẹ - Phần 2 11-05-2023 - 3153 lượt xem Nỗi đau tình mẹ - Phần 2",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:n[oỗ]i\\s*[dđ]au\\s*t[iì]nh\\s*m[eẹ]",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:24Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/noi-dau-tinh-me---phan-3",
+    "title": "Nỗi đau tình mẹ - Phần 3 12-05-2023 - 3209 lượt xem Nỗi đau tình mẹ - Phần 3",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:n[oỗ]i\\s*[dđ]au\\s*t[iì]nh\\s*m[eẹ]",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:25Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/thoai-khanh-chau-tuan---phan-1",
+    "title": "Thoại Khanh Châu Tuấn - Phần 1 10-05-2023 - 560 lượt xem Thoại Khanh Châu Tuấn - Phần 1",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:tho[aạ]i\\s*khanh",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:32Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/thoai-khanh-chau-tuan---phan-2",
+    "title": "Thoại Khanh Châu Tuấn - Phần 2 11-05-2023 - 652 lượt xem Thoại Khanh Châu Tuấn - Phần 2",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:tho[aạ]i\\s*khanh",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:33Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/thoai-khanh-chau-tuan---phan-3",
+    "title": "Thoại Khanh Châu Tuấn - Phần 3 11-05-2023 - 3180 lượt xem Thoại Khanh Châu Tuấn - Phần 3",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:tho[aạ]i\\s*khanh",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:34Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/thoai-khanh-chau-tuan---phan-4",
+    "title": "Thoại Khanh Châu Tuấn - Phần 4 11-05-2023 - 3228 lượt xem Thoại Khanh Châu Tuấn - Phần 4",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:tho[aạ]i\\s*khanh",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:34Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/tinh-cha---phan-1",
+    "title": "Tình cha - Phần 1 12-05-2023 - 3156 lượt xem Tình cha - Phần 1",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bt[iì]nh\\s*cha\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:35Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/tinh-cha---phan-2",
+    "title": "Tình cha - Phần 2 12-05-2023 - 3195 lượt xem Tình cha - Phần 2",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bt[iì]nh\\s*cha\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:36Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/tinh-cha---phan-3",
+    "title": "Tình cha - Phần 3 12-05-2023 - 3195 lượt xem Tình cha - Phần 3",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bt[iì]nh\\s*cha\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:36Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/vo-tuong-trinh-phong-2",
+    "title": "Vở tuồng Trịnh Phong 2 10-05-2023 - 426 lượt xem Vở tuồng Trịnh Phong 2",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:\\bv[oở]\\s*tu[oồ]ng\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:37Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/vtv1---le-don-bang-unesco-cong-nhan-nghe-thuat-bai-choi-trung-bo-viet-nam-(5-5-2018)",
+    "title": "VTV1 - Lễ đón bằng UNESCO công nhận nghệ thuật bài Chòi Trung bộ Việt Nam (5-5-2018) 20-10-2023 - 1853 lượt xem VTV1 - Lễ đón bằng UNESCO công nhận nghệ thuật bài Chòi Trung bộ Việt Nam (5-5-2018)",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:l[eễ]\\s*[dđ][oó]n\\s*b[aằ]ng",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:37Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/vu-an-sau-20-nam---phan-1",
+    "title": "Vụ án sau 20 năm - Phần 1 11-05-2023 - 3196 lượt xem Vụ án sau 20 năm - Phần 1",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:v[uụ]\\s*[aá]n\\s*sau\\s*20\\s*n[aă]m",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:38Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/vu-an-sau-20-nam---phan-2",
+    "title": "Vụ án sau 20 năm - Phần 2 11-05-2023 - 3186 lượt xem Vụ án sau 20 năm - Phần 2",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:v[uụ]\\s*[aá]n\\s*sau\\s*20\\s*n[aă]m",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:38Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/vu-an-sau-20-nam---phan-3",
+    "title": "Vụ án sau 20 năm - Phần 3 11-05-2023 - 3241 lượt xem Vụ án sau 20 năm - Phần 3",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:v[uụ]\\s*[aá]n\\s*sau\\s*20\\s*n[aă]m",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:39Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/vu-an-sau-20-nam---phan-4",
+    "title": "Vụ án sau 20 năm - Phần 4 11-05-2023 - 3201 lượt xem Vụ án sau 20 năm - Phần 4",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:v[uụ]\\s*[aá]n\\s*sau\\s*20\\s*n[aă]m",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:39Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/tu-lieu-video/vu-an-sau-20-nam---phan-5",
+    "title": "Vụ án sau 20 năm - Phần 5 11-05-2023 - 3193 lượt xem Vụ án sau 20 năm - Phần 5",
+    "platform": "baichoikhanhhoa_page",
+    "reason": "non_card_drama_or_talk:v[uụ]\\s*[aá]n\\s*sau\\s*20\\s*n[aă]m",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:13:40Z"
+  },
+  {
+    "candidate_url": "https://nhacdanca.net/hon-vong-phu-phan-2.html",
+    "title": "Hòn vọng phu phần 2 - Đoàn ca kịch Đài PTTH Bình Định",
+    "platform": "nhacdanca_post",
+    "reason": "non_card_drama_or_talk:\\bca\\s*k[iị]ch\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:14:23Z"
+  },
+  {
+    "candidate_url": "https://nhacdanca.net/san-khau-truyen-thanh-ca-kich-bai-choi-thoi-con-gai-da-xa.html",
+    "title": "Sân khấu truyền thanh: Ca kịch bài chòi Thời con gái đã xa - Đoàn ca kịch Đài PTTH Bình Định",
+    "platform": "nhacdanca_post",
+    "reason": "non_card_drama_or_talk:\\bca\\s*k[iị]ch\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T10:14:30Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=StOAJr-Jh9A",
+    "title": "ĐỐ EM BIẾT ANH BỐC TRÚNG QUÂN BÀI CHÒI GÌ?",
+    "platform": "youtube",
+    "reason": "blocked_video_id:StOAJr-Jh9A",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:03Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=PtyRaqk7Oms",
+    "title": "CHƯƠNG TRÌNH BÁO CÁO LIÊN HOAN BÀI CHÒI DÂN GIAN BÌNH ĐỊNH MỞ RỘNG NĂM 2022 - DÂN CA XỨ NẪU",
+    "platform": "youtube",
+    "reason": "blocked_video_id:PtyRaqk7Oms",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:06Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=w7xhnbJT5qo",
+    "title": "Bài chòi lớp: Cao Quân Bảo - Lưu Kim Đính",
+    "platform": "youtube",
+    "reason": "blocked_video_id:w7xhnbJT5qo",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:07Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=ILv_exrvpSU",
+    "title": "Dân ca bài chòi Phú Yên  | Quê hương tôi",
+    "platform": "youtube",
+    "reason": "blocked_video_id:ILv_exrvpSU",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:07Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=dWvyJuuYIYE",
+    "title": "Dân ca bài chòi Phú Yên | Nhiều nghệ sĩ",
+    "platform": "youtube",
+    "reason": "blocked_video_id:dWvyJuuYIYE",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:07Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=H1T_qXFsWLk",
+    "title": "Hội bài chòi Phú Yên. Truyền thống văn hóa Việt Nam",
+    "platform": "youtube",
+    "reason": "uncurated_news_or_vlog:du lich",
+    "matched_rule": "uncurated_news_or_vlog",
+    "logged_at_utc": "2026-11-28T11:59:07Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=bGI5dwi06A4",
+    "title": "BÀI CHÒI VÀ HÁT HỐ QUẢNG NGÃI",
+    "platform": "youtube",
+    "reason": "blocked_video_id:bGI5dwi06A4",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:07Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=OBUQtC6HB7E",
+    "title": "Khám phá loại hình nghệ thuật Bài chòi| Nguồn: TUUS Studio",
+    "platform": "youtube",
+    "reason": "blocked_video_id:OBUQtC6HB7E",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:07Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=OEg7Gv1IlHo",
+    "title": "Lan tỏa giá trị đặc sắc của Bài chòi | Khởi động ngày mới 18-1-2026",
+    "platform": "youtube",
+    "reason": "blocked_video_id:OEg7Gv1IlHo",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:08Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=bIasiipNRSM",
+    "title": "Khánh Hoà: Đa dạng hình thức giữ gìn nghệ thuật bài chòi | Truyền hình Quốc hội Việt Nam",
+    "platform": "youtube",
+    "reason": "blocked_video_id:bIasiipNRSM",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:08Z"
+  },
+  {
+    "candidate_url": "https://baichoikhanhhoa.org.vn/storage/uploads/videos/1675062694-y2meta.com - BÀI CHÒI - ĐẶC SẢN XỨ QUẢNG.mp4",
+    "title": "Nghệ thuật Bài chòi xứ Quảng 30-01-2023 - 3366 lượt xem Nghệ thuật Bài chòi xứ Quảng ...",
+    "platform": "baichoikhanhhoa_mp4",
+    "reason": "duplicate_existing:nghe-thuat-bai-choi-xu-quang-30-01-2023-3366-luot-xem-nghe-thuat-bai-choi-xu-quang:1066.8s",
+    "matched_rule": "cross_platform_dedup",
+    "logged_at_utc": "2026-11-28T11:59:08Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=-YYtjcmXVfA",
+    "title": "Quân bài Bạch Huê - hô hát bài chòi",
+    "platform": "youtube_ytsearch",
+    "reason": "blocked_video_id:-YYtjcmXVfA",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:11Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=-CUBLhBE7mY",
+    "title": "Quân bài Thái Tử - hô hát bài chòi",
+    "platform": "youtube_ytsearch",
+    "reason": "blocked_video_id:-CUBLhBE7mY",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:11Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=kpPpKmp6Y_c",
+    "title": "Quân bài Lục Đột - hô hát bài chòi",
+    "platform": "youtube_ytsearch",
+    "reason": "blocked_video_id:kpPpKmp6Y_c",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T11:59:11Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=k3JKjsEd36U",
+    "title": "Bài chòi - Phú Yên xuân quê hương | Tác giả: Huỳnh Trọng Thống - Tb: Nghệ nhân  Nguyễn Minh Uông",
+    "platform": "youtube_ytsearch",
+    "reason": "non_card_drama_or_talk:t[aá]c\\s*gi[aả]\\s*:",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T11:59:12Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=7_UCaWhgIzc",
+    "title": "Dân ca bài chòi - Thoại Khanh Châu Tuấn - Đoàn Ca kịch tỉnh Phú Yên",
+    "platform": "youtube_ytsearch",
+    "reason": "non_card_drama_or_talk:\\bca\\s*k[iị]ch\\b",
+    "matched_rule": "non_card_drama_or_talk",
+    "logged_at_utc": "2026-11-28T11:59:14Z"
+  },
+  {
+    "candidate_url": "https://www.youtube.com/watch?v=7tolM0hsR6U",
+    "title": "Gìn giữ nghệ thuật Bài chòi ở Khánh Hòa",
+    "platform": "youtube",
+    "reason": "blocked_video_id:7tolM0hsR6U",
+    "matched_rule": "blocked_video_id",
+    "logged_at_utc": "2026-11-28T12:31:21Z"
+  }
+]

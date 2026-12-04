@@ -1,0 +1,401 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=V3KFnrGWoVQ",
+    "platform": "youtube",
+    "title": "Anh học làm chi cái nghệ bài chòi - NN Minh Đức",
+    "error": "ERROR: [youtube] V3KFnrGWoVQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies",
+    "logged_at_utc": "2026-11-28T12:00:17Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=nCNH82wy8t4",
+    "platform": "youtube",
+    "title": "BÀI CHÒI HỘI AN SÂN KHẤU RỘN TIẾNG HÁT, TIẾNG CƯỜI",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=WqNdSZR65yQ",
+    "platform": "youtube",
+    "title": "Bài Chòi Hội An round",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=B2YkI5NzF9E",
+    "platform": "youtube",
+    "title": "PHÚT GIÂY THƯ GIÃN CÙNG BÀI CHÒI",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=NweSXo7Lv30",
+    "platform": "youtube",
+    "title": "NGHỆ THUẬT BÀI CHÒI – KẾT TINH VĂN HÓA DÂN GIAN",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=JKaVbg6R4-k",
+    "platform": "youtube",
+    "title": "Bài Chòi Hội An round",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=XqvreChzMz0",
+    "platform": "youtube",
+    "title": "BÀI CHÒI HỘI AN – NÉT VĂN HÓA KHÔNG THỂ BỎ LỠ",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=dVXFv9mweHo",
+    "platform": "youtube",
+    "title": "BÀN TAY VÀNG TRONG LÀNG CHƠI BÀI CHÒI HỘI AN",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Iew2UTUj2AY",
+    "platform": "youtube",
+    "title": "CLB Bài chòi Sông Hàn live 2023",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=9uoMC8jk1Tw",
+    "platform": "youtube",
+    "title": "Liên hoan Nghệ thuật Bài chòi năm 2022 - Đêm 02-05",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ZguB0o79ubs",
+    "platform": "youtube",
+    "title": "bài chòi Bình Định trong ngày hội",
+    "error": "ERROR: Unable to download video subtitles for 'vi': HTTP Error 429: Too Many Requests",
+    "logged_at_utc": "2026-11-28T10:48:56Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=PV35kcAp0y0",
+    "platform": "youtube",
+    "title": "bài chòi Khánh Hoà- Thiêng liêng tình mẹ- GTHV 2022",
+    "error": "ERROR: Unable to download video subtitles for 'vi': HTTP Error 429: Too Many Requests",
+    "logged_at_utc": "2026-11-28T10:51:58Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1WmM5zHHa09KoU-KxisBeBcdE7jZ90VyH/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Câu lạc bộ Bài chòi Cam Lâm 14-10-2023 - 1829 lượt xem Câu lạc bộ Bài chòi Cam Lâm",
+    "error": "ERROR: [GoogleDrive] 1WmM5zHHa09KoU-KxisBeBcdE7jZ90VyH: Unable to download JSON metadata: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
+    "logged_at_utc": "2026-11-28T12:12:23Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1ktBnl_dHjEYkE07ItVQE4t5H1CU0saOo/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Câu lạc bộ bài Chòi Cam Ranh 08-05-2023 - 3369 lượt xem Câu lạc bộ bài Chòi Cam Ranh",
+    "error": "ERROR: [GoogleDrive] 1ktBnl_dHjEYkE07ItVQE4t5H1CU0saOo: Unable to download JSON metadata: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/11GHNIiR2NwP_sCdSnNYtlBs-VFXrQNMG/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Câu lạc bộ bài Chòi Diên Khánh 08-05-2023 - 3358 lượt xem Câu lạc bộ bài Chòi Diên Khánh",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1McqH9EkDEj8NJrel7RA1YQdTvY3rlirg/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Câu lạc bộ Bài chòi Nha Trang 08-05-2023 - 3459 lượt xem Câu lạc bộ Bài chòi Nha Trang",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1U8oEx9bOlc0ZsJGLWYvX_NaHTstQV2OQ/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Câu lạc bộ Bài Chòi Ninh Hòa 08-05-2023 - 1837 lượt xem Câu lạc bộ Bài Chòi TX Ninh Hòa",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1eikszhGzlJu7j3sqEQvAv5C4cD2q3JKs/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Câu lạc bộ Bài chòi Vạn Ninh 08-05-2023 - 3354 lượt xem Câu lạc bộ Bài chòi Vạn Ninh",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/19jzw75lo6rWRoqIz9X7_jU_p7-UEu_sK/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn bảo hiện tự nguyện bài chòi tỉnh Quảng Nam 08-05-2023 - 1798 lượt xem Đoàn bảo hiện tự nguyện bài chòi tỉnh Quảng Nam",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1c6SS9nJfONME2v_GTHYZyZMUsTgiRcZy/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn hát nghệ thuật quần chúng tỉnh Phú Yên 08-05-2023 - 1809 lượt xem Đoàn hát nghệ thuật quần chúng tỉnh Phú Yên",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/11AFiuZSrJ2lpD2rcRIoGhcjmrQ54hTL4/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn hát nghệ thuật trung tâm VHTT Tp Nha Trang 08-05-2023 - 3343 lượt xem Đoàn hát nghệ thuật trung tâm VHTT Tp Nha Trang",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1dHqewrsfkXRTHHwyV8XwPokDXmYPMOmD/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn hát nghệ thuật tuồng tỉnh Khánh Hòa 08-05-2023 - 3261 lượt xem Đoàn hát nghệ thuật tuồng tỉnh Khánh Hòa",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1Ihw2DydvJ07EQKSfmoYq1BpZOujIaVSG/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn nghệ nhân dân gian tỉnh Bình Định 09-05-2023 - 1812 lượt xem Đoàn nghệ nhân dân gian tỉnh Bình Định",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1wof8BtMrM0k6_vg90s9NkNMy6MSw8wFs/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn nghệ nhân Hương Thủy tỉnh Thừa Thiên Huế 09-05-2023 - 1813 lượt xem Đoàn nghệ nhân Hương Thủy tỉnh Thừa Thiên Huế",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1eU6X3IYnMHVW1yjkF_pW4zgTPWy0U-cP/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn nghệ nhân tỉnh Quảng Bình 09-05-2023 - 1808 lượt xem Đoàn nghệ nhân tỉnh Quảng Bình",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1t4hyuKUdZIxp9bYXHSPODUftPDRxTKQE/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn Trung tâm VHĐA tỉnh Khánh Hòa 09-05-2023 - 1792 lượt xem Đoàn Trung tâm VHĐA tỉnh Khánh Hòa",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1d7cGR8BDtCbiiVj2TBVJsESD3lvmS94C/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Đoàn Trung tâm VHTT và TTTH TP Hội An tỉnh Quảng Nam 08-05-2023 - 1800 lượt xem Đoàn Trung tâm VHTT và TTTH TP Hội An tỉnh Quảng Nam",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/17TpisAJofkV5MxYIhh-P8H4HRC2B-Pz8/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Lễ cầu ngư đường phố 19-07-2023 - 1829 lượt xem Lễ cầu ngư đường phố",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/12lxOqeWi2aGKqIfvhZ-6F2lYglCgK8Qk/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Lễ Cúng Bà Lỗ Lường Mỹ Giang Ninh Hòa 12-05-2023 - 3191 lượt xem Lễ Cúng Bà Lỗ Lường Mỹ Giang Ninh Hòa",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1Rhw6Swb3KgniLkriGdowELj6JiGow-tO/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Lễ hội Đường phố 12-05-2023 - 1903 lượt xem Lễ hội Đường phố",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1sWeATG5iYubgbpNAwY-X-EfosTHzWLrU/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Lễ thánh mẫu Am Chúa 12-05-2023 - 3207 lượt xem Lễ thánh mẫu Am Chúa",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1rCqPBBQCeqGo1I84EynHGbEaiOOTucll/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Liên hoan Nghệ thuật Bài chòi năm 2022, Đêm 01-05 09-05-2023 - 473 lượt xem Liên hoan Nghệ thuật Bài chòi năm 2022, Đêm 01-05",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1g_AaEkxnuiot9BjUfKbQpKEkgtnUM4R4/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Nghệ nhân Nguyễn Thị Xuân Hồng 09-05-2023 - 457 lượt xem Nghệ nhân Nguyễn Thị Xuân Hồng",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1u8OQKFzOsv_hwFnsTCBrpKUCs6HDLES_/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Nghệ nhân nhân dân Trần Rí 09-05-2023 - 449 lượt xem Nghệ nhân nhân dân Trần Rí",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1FhqPQUnc4yPaJXZsH894DDKETY4HOv3C/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Nghệ nhân Tào Thị Đức 09-05-2023 - 428 lượt xem Nghệ nhân Tào Thị Đức",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1L1EdU4YWWHBZ4KOMzfJ44bHJauecGyUR/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Nghệ nhân Trần Thị Thu Vân 10-05-2023 - 430 lượt xem Nghệ nhân Trần Thị Thu Vân",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:13:14Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=HDzjkc-VJxs",
+    "platform": "youtube",
+    "title": "Bài Chòi Hội An (Nam Hội An)",
+    "error": "ERROR: [youtube] HDzjkc-VJxs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=U1yp77SSTS8",
+    "platform": "youtube",
+    "title": "HÔ HÁT BÀI CHÒI QUẢNG NGÃI || CLB BÀI CHÒI MỘ ĐỨC",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=fZR-EsXMaRQ",
+    "platform": "youtube",
+    "title": "Dân Ca Bài Chòi - Trong Tôi Có Đảng Soi Đường - Thu Hương",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=d9SzD0TKCJo",
+    "platform": "youtube",
+    "title": "Trích Bài Chòi Lớp - Ngọc Hà Châu Đạt - Bài Chòi Bình Định",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ii3UdLW52E0",
+    "platform": "youtube",
+    "title": "Listening to Bai Choi from the Nau Region of Phu Yen During the Spring Days of 2021 ✅ PHU YEN CHA...",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Lg2lFVO655A",
+    "platform": "youtube",
+    "title": "Bài chòi Phú yên 2020",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=C8F2onv9VzE",
+    "platform": "youtube",
+    "title": "Dân Ca Bài Chòi Phú Yên | Quang Thơm - Thanh Huệ | Soạn giả: Bình Thảng | Nghe quá hay!",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=w-7hCAjIOKA",
+    "platform": "youtube",
+    "title": "HÔ HÁT BÀI CHÒI - CA NGỢI THÀNH PHỐ NẴNG",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=VM6aizvgkrw",
+    "platform": "youtube",
+    "title": "Hô bài Chòi - Quảng Ngãi",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=k2M8FuLZOAo",
+    "platform": "youtube",
+    "title": "Liên hoan nghệ thuật bài chòi tỉnh Khánh Hòa",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=iOSVCbY-yaU",
+    "platform": "youtube",
+    "title": "Hội bài chòi Khánh Hòa",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=rdfUPVx2bDM",
+    "platform": "youtube",
+    "title": "bài chòi",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=fTXgrvRrkB0",
+    "platform": "youtube",
+    "title": "Bài chòi Hội An rất hay",
+    "error": "youtube_bot_check_circuit_breaker",
+    "logged_at_utc": "2026-11-28T12:00:19Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1xgh2O6tmKgkvtvRzXm63lvi3RL7fgWxT/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tập huấn Bài chòi huyện Diên Khánh 2012 08-05-2023 - 1822 lượt xem Tập huấn Bài chòi huyện Diên Khánh 2012",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1qUgzF4bVEYoujtU1SNX6qoivCGem4aVX/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tập huấn Bài chòi Cam Lâm 06-05-2023 - 3337 lượt xem Tập huấn Bài chòi Cam Lâm",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1kVMtvurI6ga-vzyepbxQvSvoMuX7bKoA/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tập huấn Bài chòi Cam Ranh 2012 08-05-2023 - 3351 lượt xem Tập huấn Bài chòi Cam Ranh 2012",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1KdReIHpkxpcmgU5ru4xcKJhv3g9ZtE7Q/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tập huấn Bài chòi huyện Ninh Hòa 2020 08-05-2023 - 3244 lượt xem Tập huấn Bài chòi huyện Ninh Hòa 2020",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1qbRSF_S8rx3RkUqhz8sEg8weOo8M3cWR/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tập huấn Bài chòi huyện Vạn Ninh 2012 08-05-2023 - 3291 lượt xem Tập huấn Bài chòi huyện Vạn Ninh 2012",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1HjTH28fFQQaJAyaJa9Upk-ab_CRVUs5v/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tập huấn Bài chòi Ninh Hòa 2012 08-05-2023 - 3251 lượt xem Tập huấn Bài chòi Ninh Hòa 2012",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/1SXaV6zgQGIKkIhmOLF3vNyYReRNX0kfi/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tháp bà Ponaga 1 12-05-2023 - 3197 lượt xem Tháp bà Ponaga 1",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  },
+  {
+    "url": "https://drive.google.com/file/d/154u5axMpz5ZIH0Ildya1dp2qEiXjiRBQ/view",
+    "platform": "baichoikhanhhoa_gdrive",
+    "title": "Tháp bà Ponaga 2 12-05-2023 - 3195 lượt xem Tháp bà Ponaga 2",
+    "error": "gdrive_429_circuit_breaker_quota_exceeded",
+    "logged_at_utc": "2026-11-28T12:17:26Z"
+  }
+]
